@@ -1,0 +1,6186 @@
+{
+ "namespace": "Slack",
+ "placeholders": [
+  "/paths/~1oauth.v2.access/get/responses/200/examples/application~1json/access_token"
+ ],
+ "operations": {
+  "POST /admin.apps.approve": "approve",
+  "GET /admin.apps.approved.list": "list",
+  "GET /admin.apps.requests.list": "list",
+  "POST /admin.apps.restrict": "restrict",
+  "GET /admin.apps.restricted.list": "list",
+  "POST /admin.conversations.archive": "archive",
+  "POST /admin.conversations.convertToPrivate": "convertToPrivate",
+  "POST /admin.conversations.create": "create",
+  "POST /admin.conversations.delete": "delete",
+  "POST /admin.conversations.disconnectShared": "disconnectShared",
+  "GET /admin.conversations.ekm.listOriginalConnectedChannelInfo": "listOriginalConnectedChannelInfo",
+  "GET /admin.conversations.getConversationPrefs": "getConversationPrefs",
+  "GET /admin.conversations.getTeams": "getTeams",
+  "POST /admin.conversations.invite": "invite",
+  "POST /admin.conversations.rename": "rename",
+  "POST /admin.conversations.restrictAccess.addGroup": "addGroup",
+  "GET /admin.conversations.restrictAccess.listGroups": "listGroups",
+  "POST /admin.conversations.restrictAccess.removeGroup": "removeGroup",
+  "GET /admin.conversations.search": "search",
+  "POST /admin.conversations.setConversationPrefs": "setConversationPrefs",
+  "POST /admin.conversations.setTeams": "setTeams",
+  "POST /admin.conversations.unarchive": "unarchive",
+  "POST /admin.emoji.add": "add",
+  "POST /admin.emoji.addAlias": "addAlias",
+  "GET /admin.emoji.list": "list",
+  "POST /admin.emoji.remove": "remove",
+  "POST /admin.emoji.rename": "rename",
+  "POST /admin.inviteRequests.approve": "approve",
+  "GET /admin.inviteRequests.approved.list": "list",
+  "GET /admin.inviteRequests.denied.list": "list",
+  "POST /admin.inviteRequests.deny": "deny",
+  "GET /admin.inviteRequests.list": "list",
+  "GET /admin.teams.admins.list": "list",
+  "POST /admin.teams.create": "create",
+  "GET /admin.teams.list": "list",
+  "GET /admin.teams.owners.list": "list",
+  "GET /admin.teams.settings.info": "info",
+  "POST /admin.teams.settings.setDefaultChannels": "setDefaultChannels",
+  "POST /admin.teams.settings.setDescription": "setDescription",
+  "POST /admin.teams.settings.setDiscoverability": "setDiscoverability",
+  "POST /admin.teams.settings.setIcon": "setIcon",
+  "POST /admin.teams.settings.setName": "setName",
+  "POST /admin.usergroups.addChannels": "addChannels",
+  "POST /admin.usergroups.addTeams": "addTeams",
+  "GET /admin.usergroups.listChannels": "listChannels",
+  "POST /admin.usergroups.removeChannels": "removeChannels",
+  "POST /admin.users.assign": "assign",
+  "POST /admin.users.invite": "invite",
+  "GET /admin.users.list": "list",
+  "POST /admin.users.remove": "remove",
+  "POST /admin.users.session.invalidate": "invalidate",
+  "POST /admin.users.session.reset": "reset",
+  "POST /admin.users.setAdmin": "setAdmin",
+  "POST /admin.users.setExpiration": "setExpiration",
+  "POST /admin.users.setOwner": "setOwner",
+  "POST /admin.users.setRegular": "setRegular",
+  "GET /api.test": "test",
+  "GET /apps.event.authorizations.list": "list",
+  "GET /apps.permissions.info": "info",
+  "GET /apps.permissions.request": "request",
+  "GET /apps.permissions.resources.list": "list",
+  "GET /apps.permissions.scopes.list": "list",
+  "GET /apps.permissions.users.list": "list",
+  "GET /apps.permissions.users.request": "request",
+  "GET /apps.uninstall": "uninstall",
+  "GET /auth.revoke": "revoke",
+  "GET /auth.test": "test",
+  "GET /bots.info": "info",
+  "POST /calls.add": "add",
+  "POST /calls.end": "end",
+  "GET /calls.info": "info",
+  "POST /calls.participants.add": "add",
+  "POST /calls.participants.remove": "remove",
+  "POST /calls.update": "update",
+  "POST /chat.delete": "delete",
+  "POST /chat.deleteScheduledMessage": "deleteScheduledMessage",
+  "GET /chat.getPermalink": "getPermalink",
+  "POST /chat.meMessage": "meMessage",
+  "POST /chat.postEphemeral": "postEphemeral",
+  "POST /chat.postMessage": "postMessage",
+  "POST /chat.scheduleMessage": "scheduleMessage",
+  "GET /chat.scheduledMessages.list": "list",
+  "POST /chat.unfurl": "unfurl",
+  "POST /chat.update": "update",
+  "POST /conversations.archive": "archive",
+  "POST /conversations.close": "close",
+  "POST /conversations.create": "create",
+  "GET /conversations.history": "history",
+  "GET /conversations.info": "info",
+  "POST /conversations.invite": "invite",
+  "POST /conversations.join": "join",
+  "POST /conversations.kick": "kick",
+  "POST /conversations.leave": "leave",
+  "GET /conversations.list": "list",
+  "POST /conversations.mark": "mark",
+  "GET /conversations.members": "members",
+  "POST /conversations.open": "open",
+  "POST /conversations.rename": "rename",
+  "GET /conversations.replies": "replies",
+  "POST /conversations.setPurpose": "setPurpose",
+  "POST /conversations.setTopic": "setTopic",
+  "POST /conversations.unarchive": "unarchive",
+  "GET /dialog.open": "open",
+  "POST /dnd.endDnd": "endDnd",
+  "POST /dnd.endSnooze": "endSnooze",
+  "GET /dnd.info": "info",
+  "POST /dnd.setSnooze": "setSnooze",
+  "GET /dnd.teamInfo": "teamInfo",
+  "GET /emoji.list": "list",
+  "POST /files.comments.delete": "delete",
+  "POST /files.delete": "delete",
+  "GET /files.info": "info",
+  "GET /files.list": "list",
+  "POST /files.remote.add": "add",
+  "GET /files.remote.info": "info",
+  "GET /files.remote.list": "list",
+  "POST /files.remote.remove": "remove",
+  "GET /files.remote.share": "share",
+  "POST /files.remote.update": "update",
+  "POST /files.revokePublicURL": "revokePublicURL",
+  "POST /files.sharedPublicURL": "sharedPublicURL",
+  "POST /files.upload": "upload",
+  "GET /migration.exchange": "exchange",
+  "GET /oauth.access": "access",
+  "GET /oauth.token": "token",
+  "GET /oauth.v2.access": "access",
+  "POST /pins.add": "add",
+  "GET /pins.list": "list",
+  "POST /pins.remove": "remove",
+  "POST /reactions.add": "add",
+  "GET /reactions.get": "get",
+  "GET /reactions.list": "list",
+  "POST /reactions.remove": "remove",
+  "POST /reminders.add": "add",
+  "POST /reminders.complete": "complete",
+  "POST /reminders.delete": "delete",
+  "GET /reminders.info": "info",
+  "GET /reminders.list": "list",
+  "GET /rtm.connect": "connect",
+  "GET /search.messages": "messages",
+  "POST /stars.add": "add",
+  "GET /stars.list": "list",
+  "POST /stars.remove": "remove",
+  "GET /team.accessLogs": "accessLogs",
+  "GET /team.billableInfo": "billableInfo",
+  "GET /team.info": "info",
+  "GET /team.integrationLogs": "integrationLogs",
+  "GET /team.profile.get": "get",
+  "POST /usergroups.create": "create",
+  "POST /usergroups.disable": "disable",
+  "POST /usergroups.enable": "enable",
+  "GET /usergroups.list": "list",
+  "POST /usergroups.update": "update",
+  "GET /usergroups.users.list": "list",
+  "POST /usergroups.users.update": "update",
+  "GET /users.conversations": "conversations",
+  "POST /users.deletePhoto": "deletePhoto",
+  "GET /users.getPresence": "getPresence",
+  "GET /users.identity": "identity",
+  "GET /users.info": "info",
+  "GET /users.list": "list",
+  "GET /users.lookupByEmail": "lookupByEmail",
+  "GET /users.profile.get": "get",
+  "POST /users.profile.set": "set",
+  "POST /users.setActive": "setActive",
+  "POST /users.setPhoto": "setPhoto",
+  "POST /users.setPresence": "setPresence",
+  "GET /views.open": "open",
+  "GET /views.publish": "publish",
+  "GET /views.push": "push",
+  "GET /views.update": "update",
+  "GET /workflows.stepCompleted": "stepCompleted",
+  "GET /workflows.stepFailed": "stepFailed",
+  "GET /workflows.updateStep": "updateStep"
+ },
+ "corrections": {
+  "definitions": {
+   "objs_channel": {
+    "properties": {
+     "latest": {
+      "items": null
+     }
+    },
+    "required": [
+     "id",
+     "name",
+     "created",
+     "creator",
+     "is_channel",
+     "is_org_shared",
+     "is_private",
+     "is_mpim",
+     "is_shared",
+     "name_normalized",
+     "topic",
+     "purpose"
+    ]
+   },
+   "objs_comment": {
+    "required": [
+     "id",
+     "created",
+     "timestamp",
+     "user",
+     "comment"
+    ]
+   },
+   "objs_conversation": {
+    "items": null,
+    "type": "object",
+    "properties": {
+     "accepted_user": {
+      "$ref": "#/definitions/defs_user_id"
+     },
+     "connected_team_ids": {
+      "type": "array",
+      "items": {}
+     },
+     "conversation_host_id": {
+      "$ref": "#/definitions/defs_workspace_id"
+     },
+     "created": {
+      "type": "integer"
+     },
+     "creator": {
+      "$ref": "#/definitions/defs_user_id"
+     },
+     "display_counts": {
+      "additionalProperties": false,
+      "properties": {
+       "display_counts": {
+        "type": "integer"
+       },
+       "guest_counts": {
+        "type": "integer"
+       }
+      },
+      "required": [
+       "display_counts",
+       "guest_counts"
+      ],
+      "type": "object"
+     },
+     "enterprise_id": {
+      "$ref": "#/definitions/defs_enterprise_id"
+     },
+     "has_pins": {
+      "type": "boolean"
+     },
+     "id": {},
+     "internal_team_ids": {
+      "items": {
+       "$ref": "#/definitions/defs_team"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+     },
+     "is_archived": {
+      "type": "boolean"
+     },
+     "is_channel": {
+      "type": "boolean"
+     },
+     "is_ext_shared": {
+      "type": "boolean"
+     },
+     "is_frozen": {
+      "type": "boolean"
+     },
+     "is_general": {
+      "type": "boolean"
+     },
+     "is_global_shared": {
+      "type": "boolean"
+     },
+     "is_group": {
+      "type": "boolean"
+     },
+     "is_im": {
+      "type": "boolean"
+     },
+     "is_member": {
+      "type": "boolean"
+     },
+     "is_moved": {
+      "type": "integer"
+     },
+     "is_mpim": {
+      "type": "boolean"
+     },
+     "is_non_threadable": {
+      "type": "boolean"
+     },
+     "is_open": {
+      "type": "boolean"
+     },
+     "is_org_default": {
+      "type": "boolean"
+     },
+     "is_org_mandatory": {
+      "type": "boolean"
+     },
+     "is_org_shared": {
+      "type": "boolean"
+     },
+     "is_pending_ext_shared": {
+      "type": "boolean"
+     },
+     "is_private": {
+      "type": "boolean"
+     },
+     "is_read_only": {
+      "type": "boolean"
+     },
+     "is_shared": {
+      "type": "boolean"
+     },
+     "is_starred": {
+      "type": "boolean"
+     },
+     "is_thread_only": {
+      "type": "boolean"
+     },
+     "last_read": {
+      "$ref": "#/definitions/defs_ts"
+     },
+     "latest": {},
+     "members": {
+      "items": {
+       "$ref": "#/definitions/defs_user_id"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+     },
+     "name": {
+      "type": "string"
+     },
+     "name_normalized": {
+      "type": "string"
+     },
+     "num_members": {
+      "type": "integer"
+     },
+     "parent_conversation": {},
+     "pending_connected_team_ids": {
+      "items": {
+       "$ref": "#/definitions/defs_team"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+     },
+     "pending_shared": {
+      "items": {
+       "$ref": "#/definitions/defs_team"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+     },
+     "pin_count": {
+      "type": "integer"
+     },
+     "previous_names": {
+      "items": {
+       "$ref": "#/definitions/defs_channel_name"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+     },
+     "priority": {
+      "type": "number"
+     },
+     "purpose": {
+      "additionalProperties": false,
+      "properties": {
+       "creator": {
+        "$ref": "#/definitions/defs_topic_purpose_creator"
+       },
+       "last_set": {
+        "type": "integer"
+       },
+       "value": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "value",
+       "creator",
+       "last_set"
+      ],
+      "type": "object"
+     },
+     "shared_team_ids": {
+      "items": {
+       "$ref": "#/definitions/defs_team"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": true
+     },
+     "shares": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "properties": {
+        "accepted_user": {
+         "$ref": "#/definitions/defs_user_id"
+        },
+        "is_active": {
+         "type": "boolean"
+        },
+        "team": {
+         "$ref": "#/definitions/objs_team"
+        },
+        "user": {
+         "$ref": "#/definitions/defs_user_id"
+        },
+        "date_create": {
+         "type": "integer"
+        },
+        "id": {
+         "$ref": "#/definitions/defs_team"
+        },
+        "name": {
+         "type": "string"
+        }
+       },
+       "required": [
+        "team",
+        "is_active"
+       ]
+      }
+     },
+     "timezone_count": {
+      "type": "integer"
+     },
+     "topic": {
+      "additionalProperties": false,
+      "properties": {
+       "creator": {
+        "$ref": "#/definitions/defs_topic_purpose_creator"
+       },
+       "last_set": {
+        "type": "integer"
+       },
+       "value": {
+        "type": "string"
+       }
+      },
+      "required": [
+       "value",
+       "creator",
+       "last_set"
+      ],
+      "type": "object"
+     },
+     "unlinked": {
+      "title": "Field to determine whether a channel has ever been shared/disconnected in the past",
+      "type": "integer"
+     },
+     "unread_count": {
+      "type": "integer"
+     },
+     "unread_count_display": {
+      "type": "integer"
+     },
+     "use_case": {
+      "type": "string"
+     },
+     "user": {
+      "$ref": "#/definitions/defs_user_id"
+     },
+     "version": {
+      "type": "integer"
+     },
+     "is_user_deleted": {
+      "type": "boolean"
+     }
+    },
+    "required": [
+     "id",
+     "created",
+     "is_org_shared",
+     "is_im"
+    ]
+   },
+   "objs_message": {
+    "properties": {
+     "bot_id": {
+      "items": null
+     }
+    },
+    "required": [
+     "text",
+     "ts"
+    ]
+   },
+   "objs_resources": {
+    "properties": {
+     "excluded_ids": {
+      "items": {
+       "items": null,
+       "type": "string"
+      }
+     },
+     "ids": {
+      "items": {
+       "items": null,
+       "type": "string"
+      }
+     }
+    }
+   },
+   "objs_response_metadata": {
+    "items": null,
+    "type": "object",
+    "properties": {
+     "next_cursor": {
+      "type": "string"
+     },
+     "messages": {
+      "items": {
+       "type": "string"
+      },
+      "type": "array"
+     },
+     "warnings": {
+      "items": {
+       "enum": [
+        "method_deprecated"
+       ],
+       "type": "string"
+      },
+      "type": "array"
+     }
+    }
+   },
+   "objs_subteam": {
+    "properties": {
+     "auto_type": {
+      "items": null
+     },
+     "deleted_by": {
+      "items": null
+     },
+     "user_count": {
+      "type": null
+     }
+    },
+    "required": [
+     "id",
+     "team_id",
+     "is_usergroup",
+     "name",
+     "description",
+     "handle",
+     "is_external",
+     "date_create",
+     "date_update",
+     "date_delete",
+     "auto_type",
+     "created_by",
+     "updated_by",
+     "deleted_by",
+     "prefs"
+    ]
+   },
+   "objs_team": {
+    "properties": {
+     "description": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "discoverable": {
+      "items": null
+     }
+    }
+   },
+   "objs_team_profile_field": {
+    "properties": {
+     "field_name": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "is_hidden": {
+      "type": null
+     },
+     "options": {
+      "items": null
+     },
+     "possible_values": {
+      "type": "array",
+      "x-nullable": true
+     }
+    }
+   },
+   "objs_team_profile_field_option": {
+    "properties": {
+     "is_custom": {
+      "type": "boolean",
+      "x-nullable": true
+     },
+     "is_multiple_entry": {
+      "type": "boolean",
+      "x-nullable": true
+     },
+     "is_protected": {
+      "type": "boolean",
+      "x-nullable": true
+     },
+     "is_scim": {
+      "type": "boolean",
+      "x-nullable": true
+     }
+    }
+   },
+   "objs_user": {
+    "items": null,
+    "type": "object",
+    "properties": {
+     "color": {
+      "type": "string"
+     },
+     "deleted": {
+      "type": "boolean"
+     },
+     "enterprise_user": {
+      "$ref": "#/definitions/objs_enterprise_user"
+     },
+     "has_2fa": {
+      "type": "boolean"
+     },
+     "id": {
+      "$ref": "#/definitions/defs_user_id"
+     },
+     "is_admin": {
+      "type": "boolean"
+     },
+     "is_app_user": {
+      "type": "boolean"
+     },
+     "is_bot": {
+      "type": "boolean"
+     },
+     "is_external": {
+      "type": "boolean"
+     },
+     "is_forgotten": {
+      "type": "boolean"
+     },
+     "is_invited_user": {
+      "type": "boolean"
+     },
+     "is_owner": {
+      "type": "boolean"
+     },
+     "is_primary_owner": {
+      "type": "boolean"
+     },
+     "is_restricted": {
+      "type": "boolean"
+     },
+     "is_stranger": {
+      "type": "boolean"
+     },
+     "is_ultra_restricted": {
+      "type": "boolean"
+     },
+     "locale": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "presence": {
+      "type": "string"
+     },
+     "profile": {
+      "$ref": "#/definitions/objs_user_profile"
+     },
+     "real_name": {
+      "type": "string"
+     },
+     "team": {
+      "$ref": "#/definitions/defs_workspace_id"
+     },
+     "team_id": {
+      "$ref": "#/definitions/defs_workspace_id"
+     },
+     "team_profile": {
+      "additionalProperties": false,
+      "properties": {
+       "fields": {
+        "items": {
+         "$ref": "#/definitions/objs_team_profile_field"
+        },
+        "minItems": 1,
+        "type": "array",
+        "uniqueItems": true
+       }
+      },
+      "required": [
+       "fields"
+      ],
+      "type": "object"
+     },
+     "two_factor_type": {
+      "type": "string"
+     },
+     "tz": {},
+     "tz_label": {
+      "type": "string"
+     },
+     "tz_offset": {
+      "type": "number"
+     },
+     "updated": {
+      "type": "number"
+     },
+     "teams": {
+      "items": {
+       "$ref": "#/definitions/defs_workspace_id"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": true
+     }
+    },
+    "required": [
+     "id",
+     "name",
+     "profile",
+     "is_bot",
+     "updated"
+    ]
+   },
+   "objs_user_profile": {
+    "properties": {
+     "email": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "fields": {
+      "type": null,
+      "x-nullable": true
+     },
+     "first_name": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "guest_expiration_ts": {
+      "type": "integer",
+      "x-nullable": true
+     },
+     "guest_invited_by": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "image_1024": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "image_192": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "image_24": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "image_32": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "image_48": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "image_512": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "image_72": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "image_original": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "is_restricted": {
+      "type": "boolean",
+      "x-nullable": true
+     },
+     "is_ultra_restricted": {
+      "type": "boolean",
+      "x-nullable": true
+     },
+     "last_name": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "name": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "status_default_text_canonical": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "status_text_canonical": {
+      "type": "string",
+      "x-nullable": true
+     },
+     "username": {
+      "type": "string",
+      "x-nullable": true
+     }
+    },
+    "required": [
+     "real_name",
+     "display_name",
+     "avatar_hash",
+     "real_name_normalized",
+     "display_name_normalized"
+    ]
+   },
+   "objs_user_profile_short": {
+    "properties": {
+     "first_name": {
+      "type": "string",
+      "x-nullable": true
+     }
+    }
+   }
+  },
+  "paths": {
+   "/admin.apps.approve": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The id of the app to approve.",
+       "in": "formData",
+       "name": "app_id",
+       "type": "string"
+      },
+      {
+       "description": "The id of the request to approve.",
+       "in": "formData",
+       "name": "request_id",
+       "type": "string"
+      },
+      {
+       "in": "formData",
+       "name": "team_id",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/apps"
+   },
+   "/admin.apps.approved.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "The maximum number of items to return. Must be between 1 - 1000 both inclusive.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Set `cursor` to `next_cursor` returned by the previous call to list items in the next page",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "team_id",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "enterprise_id",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/apps/approved"
+   },
+   "/admin.apps.requests.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "The maximum number of items to return. Must be between 1 - 1000 both inclusive.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Set `cursor` to `next_cursor` returned by the previous call to list items in the next page",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "team_id",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/apps/requests"
+   },
+   "/admin.apps.restrict": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The id of the app to restrict.",
+       "in": "formData",
+       "name": "app_id",
+       "type": "string"
+      },
+      {
+       "description": "The id of the request to restrict.",
+       "in": "formData",
+       "name": "request_id",
+       "type": "string"
+      },
+      {
+       "in": "formData",
+       "name": "team_id",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/apps"
+   },
+   "/admin.apps.restricted.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "The maximum number of items to return. Must be between 1 - 1000 both inclusive.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Set `cursor` to `next_cursor` returned by the previous call to list items in the next page",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "team_id",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "enterprise_id",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/apps/restricted"
+   },
+   "/admin.conversations.archive": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The channel to archive.",
+       "in": "formData",
+       "name": "channel_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations"
+   },
+   "/admin.conversations.convertToPrivate": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The channel to convert to private.",
+       "in": "formData",
+       "name": "channel_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations"
+   },
+   "/admin.conversations.create": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Name of the public or private channel to create.",
+       "in": "formData",
+       "name": "name",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Description of the public or private channel to create.",
+       "in": "formData",
+       "name": "description",
+       "type": "string"
+      },
+      {
+       "description": "When `true`, creates a private channel instead of a public channel",
+       "in": "formData",
+       "name": "is_private",
+       "required": true,
+       "type": "boolean"
+      },
+      {
+       "description": "When `true`, the channel will be available org-wide. Note: if the channel is not `org_wide=true`, you must specify a `team_id` for this channel",
+       "in": "formData",
+       "name": "org_wide",
+       "type": "boolean"
+      },
+      {
+       "description": "The workspace to create the channel in. Note: this argument is required unless you set `org_wide=true`.",
+       "in": "formData",
+       "name": "team_id",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations"
+   },
+   "/admin.conversations.delete": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The channel to delete.",
+       "in": "formData",
+       "name": "channel_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations"
+   },
+   "/admin.conversations.disconnectShared": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The channel to be disconnected from some workspaces.",
+       "in": "formData",
+       "name": "channel_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The team to be removed from the channel. Currently only a single team id can be specified.",
+       "in": "formData",
+       "name": "leaving_team_ids",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations"
+   },
+   "/admin.conversations.ekm.listOriginalConnectedChannelInfo": {
+    "get": {
+     "parameters": [
+      {
+       "description": "A comma-separated list of channels to filter to.",
+       "in": "query",
+       "name": "channel_ids",
+       "type": "string"
+      },
+      {
+       "description": "A comma-separated list of the workspaces to which the channels you would like returned belong.",
+       "in": "query",
+       "name": "team_ids",
+       "type": "string"
+      },
+      {
+       "description": "The maximum number of items to return. Must be between 1 - 1000 both inclusive.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Set `cursor` to `next_cursor` returned by the previous call to list items in the next page.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations/ekm"
+   },
+   "/admin.conversations.getConversationPrefs": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The channel to get preferences for.",
+       "in": "query",
+       "name": "channel_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations"
+   },
+   "/admin.conversations.getTeams": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The channel to determine connected workspaces within the organization for.",
+       "in": "query",
+       "name": "channel_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Set `cursor` to `next_cursor` returned by the previous call to list items in the next page",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "description": "The maximum number of items to return. Must be between 1 - 1000 both inclusive.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations"
+   },
+   "/admin.conversations.invite": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The users to invite.",
+       "in": "formData",
+       "name": "user_ids",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The channel that the users will be invited to.",
+       "in": "formData",
+       "name": "channel_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations"
+   },
+   "/admin.conversations.rename": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The channel to rename.",
+       "in": "formData",
+       "name": "channel_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "in": "formData",
+       "name": "name",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations"
+   },
+   "/admin.conversations.restrictAccess.addGroup": {
+    "post": {
+     "parameters": [
+      {
+       "description": "The workspace where the channel exists. This argument is required for channels only tied to one workspace, and optional for channels that are shared across an organization.",
+       "in": "formData",
+       "name": "team_id",
+       "type": "string"
+      },
+      {
+       "description": "The [IDP Group](https://slack.com/help/articles/115001435788-Connect-identity-provider-groups-to-your-Enterprise-Grid-org) ID to be an allowlist for the private channel.",
+       "in": "formData",
+       "name": "group_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The channel to link this group to.",
+       "in": "formData",
+       "name": "channel_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations/restrictAccess"
+   },
+   "/admin.conversations.restrictAccess.listGroups": {
+    "get": {
+     "parameters": [
+      {
+       "in": "query",
+       "name": "channel_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The workspace where the channel exists. This argument is required for channels only tied to one workspace, and optional for channels that are shared across an organization.",
+       "in": "query",
+       "name": "team_id",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations/restrictAccess"
+   },
+   "/admin.conversations.restrictAccess.removeGroup": {
+    "post": {
+     "parameters": [
+      {
+       "description": "The workspace where the channel exists. This argument is required for channels only tied to one workspace, and optional for channels that are shared across an organization.",
+       "in": "formData",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The [IDP Group](https://slack.com/help/articles/115001435788-Connect-identity-provider-groups-to-your-Enterprise-Grid-org) ID to remove from the private channel.",
+       "in": "formData",
+       "name": "group_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The channel to remove the linked group from.",
+       "in": "formData",
+       "name": "channel_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations/restrictAccess"
+   },
+   "/admin.conversations.search": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Comma separated string of team IDs, signifying the workspaces to search through.",
+       "in": "query",
+       "name": "team_ids",
+       "type": "string"
+      },
+      {
+       "description": "Name of the the channel to query by.",
+       "in": "query",
+       "name": "query",
+       "type": "string"
+      },
+      {
+       "description": "Maximum number of items to be returned. Must be between 1 - 20 both inclusive. Default is 10.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Set `cursor` to `next_cursor` returned by the previous call to list items in the next page.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "description": "The type of channel to include or exclude in the search. For example `private` will search private channels, while `private_exclude` will exclude them. For a full list of types, check the [Types section](#types).",
+       "in": "query",
+       "name": "search_channel_types",
+       "type": "string"
+      },
+      {
+       "description": "Possible values are `relevant` (search ranking based on what we think is closest), `name` (alphabetical), `member_count` (number of users in the channel), and `created` (date channel was created). You can optionally pair this with the `sort_dir` arg to change how it is sorted ",
+       "in": "query",
+       "name": "sort",
+       "type": "string"
+      },
+      {
+       "description": "Sort direction. Possible values are `asc` for ascending order like (1, 2, 3) or (a, b, c), and `desc` for descending order like (3, 2, 1) or (c, b, a)",
+       "in": "query",
+       "name": "sort_dir",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "channels"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations"
+   },
+   "/admin.conversations.setConversationPrefs": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The channel to set the prefs for",
+       "in": "formData",
+       "name": "channel_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The prefs for this channel in a stringified JSON format.",
+       "in": "formData",
+       "name": "prefs",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations"
+   },
+   "/admin.conversations.setTeams": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The encoded `channel_id` to add or remove to workspaces.",
+       "in": "formData",
+       "name": "channel_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The workspace to which the channel belongs. Omit this argument if the channel is a cross-workspace shared channel.",
+       "in": "formData",
+       "name": "team_id",
+       "type": "string"
+      },
+      {
+       "description": "A comma-separated list of workspaces to which the channel should be shared. Not required if the channel is being shared org-wide.",
+       "in": "formData",
+       "name": "target_team_ids",
+       "type": "string"
+      },
+      {
+       "description": "True if channel has to be converted to an org channel",
+       "in": "formData",
+       "name": "org_channel",
+       "type": "boolean"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations"
+   },
+   "/admin.conversations.unarchive": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The channel to unarchive.",
+       "in": "formData",
+       "name": "channel_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/conversations"
+   },
+   "/admin.emoji.add": {
+    "post": {
+     "parameters": [
+      {
+       "description": "The name of the emoji to be removed. Colons (`:myemoji:`) around the value are not required, although they may be included.",
+       "in": "formData",
+       "name": "name",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The URL of a file to use as an image for the emoji. Square images under 128KB and with transparent backgrounds work best.",
+       "in": "formData",
+       "name": "url",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/emoji"
+   },
+   "/admin.emoji.addAlias": {
+    "post": {
+     "parameters": [
+      {
+       "description": "The name of the emoji to be aliased. Colons (`:myemoji:`) around the value are not required, although they may be included.",
+       "in": "formData",
+       "name": "name",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The alias of the emoji.",
+       "in": "formData",
+       "name": "alias_for",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/emoji"
+   },
+   "/admin.emoji.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Set `cursor` to `next_cursor` returned by the previous call to list items in the next page",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "description": "The maximum number of items to return. Must be between 1 - 1000 both inclusive.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/emoji"
+   },
+   "/admin.emoji.remove": {
+    "post": {
+     "parameters": [
+      {
+       "description": "The name of the emoji to be removed. Colons (`:myemoji:`) around the value are not required, although they may be included.",
+       "in": "formData",
+       "name": "name",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/emoji"
+   },
+   "/admin.emoji.rename": {
+    "post": {
+     "parameters": [
+      {
+       "description": "The name of the emoji to be renamed. Colons (`:myemoji:`) around the value are not required, although they may be included.",
+       "in": "formData",
+       "name": "name",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The new name of the emoji.",
+       "in": "formData",
+       "name": "new_name",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/emoji"
+   },
+   "/admin.inviteRequests.approve": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID for the workspace where the invite request was made.",
+       "in": "formData",
+       "name": "team_id",
+       "type": "string"
+      },
+      {
+       "description": "ID of the request to invite.",
+       "in": "formData",
+       "name": "invite_request_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/inviteRequests"
+   },
+   "/admin.inviteRequests.approved.list": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID for the workspace where the invite requests were made.",
+       "in": "query",
+       "name": "team_id",
+       "type": "string"
+      },
+      {
+       "description": "Value of the `next_cursor` field sent as part of the previous API response",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "description": "The number of results that will be returned by the API on each invocation. Must be between 1 - 1000, both inclusive",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/inviteRequests/approved"
+   },
+   "/admin.inviteRequests.denied.list": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID for the workspace where the invite requests were made.",
+       "in": "query",
+       "name": "team_id",
+       "type": "string"
+      },
+      {
+       "description": "Value of the `next_cursor` field sent as part of the previous api response",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "description": "The number of results that will be returned by the API on each invocation. Must be between 1 - 1000 both inclusive",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/inviteRequests/denied"
+   },
+   "/admin.inviteRequests.deny": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID for the workspace where the invite request was made.",
+       "in": "formData",
+       "name": "team_id",
+       "type": "string"
+      },
+      {
+       "description": "ID of the request to invite.",
+       "in": "formData",
+       "name": "invite_request_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/inviteRequests"
+   },
+   "/admin.inviteRequests.list": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID for the workspace where the invite requests were made.",
+       "in": "query",
+       "name": "team_id",
+       "type": "string"
+      },
+      {
+       "description": "Value of the `next_cursor` field sent as part of the previous API response",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "description": "The number of results that will be returned by the API on each invocation. Must be between 1 - 1000, both inclusive",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/inviteRequests"
+   },
+   "/admin.teams.admins.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "The maximum number of items to return.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Set `cursor` to `next_cursor` returned by the previous call to list items in the next page.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/teams/admins"
+   },
+   "/admin.teams.create": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Team domain (for example, slacksoftballteam).",
+       "in": "formData",
+       "name": "team_domain",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Team name (for example, Slack Softball Team).",
+       "in": "formData",
+       "name": "team_name",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Description for the team.",
+       "in": "formData",
+       "name": "team_description",
+       "type": "string"
+      },
+      {
+       "description": "Who can join the team. A team's discoverability can be `open`, `closed`, `invite_only`, or `unlisted`.",
+       "in": "formData",
+       "name": "team_discoverability",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/teams"
+   },
+   "/admin.teams.list": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The maximum number of items to return. Must be between 1 - 100 both inclusive.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Set `cursor` to `next_cursor` returned by the previous call to list items in the next page.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/teams"
+   },
+   "/admin.teams.owners.list": {
+    "get": {
+     "parameters": [
+      {
+       "in": "query",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The maximum number of items to return. Must be between 1 - 1000 both inclusive.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Set `cursor` to `next_cursor` returned by the previous call to list items in the next page.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/teams/owners"
+   },
+   "/admin.teams.settings.info": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "in": "query",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/teams/settings"
+   },
+   "/admin.teams.settings.setDefaultChannels": {
+    "post": {
+     "parameters": [
+      {
+       "description": "ID for the workspace to set the default channel for.",
+       "in": "formData",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "An array of channel IDs.",
+       "in": "formData",
+       "name": "channel_ids",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/teams/settings"
+   },
+   "/admin.teams.settings.setDescription": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID for the workspace to set the description for.",
+       "in": "formData",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The new description for the workspace.",
+       "in": "formData",
+       "name": "description",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/teams/settings"
+   },
+   "/admin.teams.settings.setDiscoverability": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The ID of the workspace to set discoverability on.",
+       "in": "formData",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "This workspace's discovery setting. It must be set to one of `open`, `invite_only`, `closed`, or `unlisted`.",
+       "in": "formData",
+       "name": "discoverability",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/teams/settings"
+   },
+   "/admin.teams.settings.setIcon": {
+    "post": {
+     "parameters": [
+      {
+       "description": "Image URL for the icon",
+       "in": "formData",
+       "name": "image_url",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "ID for the workspace to set the icon for.",
+       "in": "formData",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/teams/settings"
+   },
+   "/admin.teams.settings.setName": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID for the workspace to set the name for.",
+       "in": "formData",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The new name of the workspace.",
+       "in": "formData",
+       "name": "name",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/teams/settings"
+   },
+   "/admin.usergroups.addChannels": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID of the IDP group to add default channels for.",
+       "in": "formData",
+       "name": "usergroup_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The workspace to add default channels in.",
+       "in": "formData",
+       "name": "team_id",
+       "type": "string"
+      },
+      {
+       "description": "Comma separated string of channel IDs.",
+       "in": "formData",
+       "name": "channel_ids",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/usergroups"
+   },
+   "/admin.usergroups.addTeams": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "An encoded usergroup (IDP Group) ID.",
+       "in": "formData",
+       "name": "usergroup_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "A comma separated list of encoded team (workspace) IDs. Each workspace *MUST* belong to the organization associated with the token.",
+       "in": "formData",
+       "name": "team_ids",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "When `true`, this method automatically creates new workspace accounts for the IDP group members.",
+       "in": "formData",
+       "name": "auto_provision",
+       "type": "boolean"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/usergroups"
+   },
+   "/admin.usergroups.listChannels": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID of the IDP group to list default channels for.",
+       "in": "query",
+       "name": "usergroup_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "ID of the the workspace.",
+       "in": "query",
+       "name": "team_id",
+       "type": "string"
+      },
+      {
+       "description": "Flag to include or exclude the count of members per channel.",
+       "in": "query",
+       "name": "include_num_members",
+       "type": "boolean"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/usergroups"
+   },
+   "/admin.usergroups.removeChannels": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID of the IDP Group",
+       "in": "formData",
+       "name": "usergroup_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Comma-separated string of channel IDs",
+       "in": "formData",
+       "name": "channel_ids",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/usergroups"
+   },
+   "/admin.users.assign": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The ID (`T1234`) of the workspace.",
+       "in": "formData",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The ID of the user to add to the workspace.",
+       "in": "formData",
+       "name": "user_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "True if user should be added to the workspace as a guest.",
+       "in": "formData",
+       "name": "is_restricted",
+       "type": "boolean"
+      },
+      {
+       "description": "True if user should be added to the workspace as a single-channel guest.",
+       "in": "formData",
+       "name": "is_ultra_restricted",
+       "type": "boolean"
+      },
+      {
+       "description": "Comma separated values of channel IDs to add user in the new workspace.",
+       "in": "formData",
+       "name": "channel_ids",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/users"
+   },
+   "/admin.users.invite": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The ID (`T1234`) of the workspace.",
+       "in": "formData",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The email address of the person to invite.",
+       "in": "formData",
+       "name": "email",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "A comma-separated list of `channel_id`s for this user to join. At least one channel is required.",
+       "in": "formData",
+       "name": "channel_ids",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "An optional message to send to the user in the invite email.",
+       "in": "formData",
+       "name": "custom_message",
+       "type": "string"
+      },
+      {
+       "description": "Full name of the user.",
+       "in": "formData",
+       "name": "real_name",
+       "type": "string"
+      },
+      {
+       "description": "Allow this invite to be resent in the future if a user has not signed up yet. (default: false)",
+       "in": "formData",
+       "name": "resend",
+       "type": "boolean"
+      },
+      {
+       "description": "Is this user a multi-channel guest user? (default: false)",
+       "in": "formData",
+       "name": "is_restricted",
+       "type": "boolean"
+      },
+      {
+       "description": "Is this user a single channel guest user? (default: false)",
+       "in": "formData",
+       "name": "is_ultra_restricted",
+       "type": "boolean"
+      },
+      {
+       "description": "Timestamp when guest account should be disabled. Only include this timestamp if you are inviting a guest user and you want their account to expire on a certain date.",
+       "in": "formData",
+       "name": "guest_expiration_ts",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/users"
+   },
+   "/admin.users.list": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The ID (`T1234`) of the workspace.",
+       "in": "query",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Set `cursor` to `next_cursor` returned by the previous call to list items in the next page.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "description": "Limit for how many users to be retrieved per page",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/users"
+   },
+   "/admin.users.remove": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The ID (`T1234`) of the workspace.",
+       "in": "formData",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The ID of the user to remove.",
+       "in": "formData",
+       "name": "user_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/users"
+   },
+   "/admin.users.session.invalidate": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID of the team that the session belongs to",
+       "in": "formData",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "in": "formData",
+       "name": "session_id",
+       "required": true,
+       "type": "integer"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/users/session"
+   },
+   "/admin.users.session.reset": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The ID of the user to wipe sessions for",
+       "in": "formData",
+       "name": "user_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Only expire mobile sessions (default: false)",
+       "in": "formData",
+       "name": "mobile_only",
+       "type": "boolean"
+      },
+      {
+       "description": "Only expire web sessions (default: false)",
+       "in": "formData",
+       "name": "web_only",
+       "type": "boolean"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/users/session"
+   },
+   "/admin.users.setAdmin": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The ID (`T1234`) of the workspace.",
+       "in": "formData",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The ID of the user to designate as an admin.",
+       "in": "formData",
+       "name": "user_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/users"
+   },
+   "/admin.users.setExpiration": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The ID (`T1234`) of the workspace.",
+       "in": "formData",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The ID of the user to set an expiration for.",
+       "in": "formData",
+       "name": "user_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Timestamp when guest account should be disabled.",
+       "in": "formData",
+       "name": "expiration_ts",
+       "required": true,
+       "type": "integer"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/users"
+   },
+   "/admin.users.setOwner": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The ID (`T1234`) of the workspace.",
+       "in": "formData",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Id of the user to promote to owner.",
+       "in": "formData",
+       "name": "user_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/users"
+   },
+   "/admin.users.setRegular": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The ID (`T1234`) of the workspace.",
+       "in": "formData",
+       "name": "team_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The ID of the user to designate as a regular user.",
+       "in": "formData",
+       "name": "user_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/admin/users"
+   },
+   "/api.test": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/api"
+   },
+   "/apps.event.authorizations.list": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "in": "query",
+       "name": "event_context",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/apps/event/authorizations"
+   },
+   "/apps.permissions.info": {
+    "get": {
+     "parameters": [],
+     "x-refused-success": true
+    },
+    "x-place": "/apps/permissions"
+   },
+   "/apps.permissions.request": {
+    "get": {
+     "parameters": [
+      {
+       "description": "A comma separated list of scopes to request for",
+       "in": "query",
+       "name": "scopes",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Token used to trigger the permissions API",
+       "in": "query",
+       "name": "trigger_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/apps/permissions"
+   },
+   "/apps.permissions.resources.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Paginate through collections of data by setting the `cursor` parameter to a `next_cursor` attribute returned by a previous request's `response_metadata`. Default value fetches the first \"page\" of the collection. See [pagination](/docs/pagination) for more detail.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "description": "The maximum number of items to return.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/apps/permissions/resources"
+   },
+   "/apps.permissions.scopes.list": {
+    "get": {
+     "parameters": [],
+     "x-refused-success": true
+    },
+    "x-place": "/apps/permissions/scopes"
+   },
+   "/apps.permissions.users.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Paginate through collections of data by setting the `cursor` parameter to a `next_cursor` attribute returned by a previous request's `response_metadata`. Default value fetches the first \"page\" of the collection. See [pagination](/docs/pagination) for more detail.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "description": "The maximum number of items to return.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/apps/permissions/users"
+   },
+   "/apps.permissions.users.request": {
+    "get": {
+     "parameters": [
+      {
+       "description": "A comma separated list of user scopes to request for",
+       "in": "query",
+       "name": "scopes",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Token used to trigger the request",
+       "in": "query",
+       "name": "trigger_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The user this scope is being requested for",
+       "in": "query",
+       "name": "user",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/apps/permissions/users"
+   },
+   "/apps.uninstall": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Issued when you created your application.",
+       "in": "query",
+       "name": "client_id",
+       "type": "string"
+      },
+      {
+       "description": "Issued when you created your application.",
+       "in": "query",
+       "name": "client_secret",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/apps"
+   },
+   "/auth.revoke": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Setting this parameter to `1` triggers a _testing mode_ where the specified token will not actually be revoked.",
+       "in": "query",
+       "name": "test",
+       "type": "boolean"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/auth"
+   },
+   "/auth.test": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [],
+     "x-refused-success": true
+    },
+    "x-place": "/auth"
+   },
+   "/bots.info": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Bot user to get info on",
+       "in": "query",
+       "name": "bot",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/bots"
+   },
+   "/calls.add": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "An ID supplied by the 3rd-party Call provider. It must be unique across all Calls from that service.",
+       "in": "formData",
+       "name": "external_unique_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "An optional, human-readable ID supplied by the 3rd-party Call provider. If supplied, this ID will be displayed in the Call object.",
+       "in": "formData",
+       "name": "external_display_id",
+       "type": "string"
+      },
+      {
+       "description": "The URL required for a client to join the Call.",
+       "in": "formData",
+       "name": "join_url",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "When supplied, available Slack clients will attempt to directly launch the 3rd-party Call with this URL.",
+       "in": "formData",
+       "name": "desktop_app_join_url",
+       "type": "string"
+      },
+      {
+       "description": "Call start time in UTC UNIX timestamp format",
+       "in": "formData",
+       "name": "date_start",
+       "type": "integer"
+      },
+      {
+       "description": "The name of the Call.",
+       "in": "formData",
+       "name": "title",
+       "type": "string"
+      },
+      {
+       "description": "The valid Slack user ID of the user who created this Call. When this method is called with a user token, the `created_by` field is optional and defaults to the authed user of the token. Otherwise, the field is required.",
+       "in": "formData",
+       "name": "created_by",
+       "type": "string"
+      },
+      {
+       "description": "The list of users to register as participants in the Call. [Read more on how to specify users here](/apis/calls#users).",
+       "in": "formData",
+       "name": "users",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/calls"
+   },
+   "/calls.end": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "`id` returned when registering the call using the [`calls.add`](/methods/calls.add) method.",
+       "in": "formData",
+       "name": "id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Call duration in seconds",
+       "in": "formData",
+       "name": "duration",
+       "type": "integer"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/calls"
+   },
+   "/calls.info": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "`id` of the Call returned by the [`calls.add`](/methods/calls.add) method.",
+       "in": "query",
+       "name": "id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/calls"
+   },
+   "/calls.participants.add": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "`id` returned by the [`calls.add`](/methods/calls.add) method.",
+       "in": "formData",
+       "name": "id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The list of users to add as participants in the Call. [Read more on how to specify users here](/apis/calls#users).",
+       "in": "formData",
+       "name": "users",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/calls/participants"
+   },
+   "/calls.participants.remove": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "`id` returned by the [`calls.add`](/methods/calls.add) method.",
+       "in": "formData",
+       "name": "id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The list of users to remove as participants in the Call. [Read more on how to specify users here](/apis/calls#users).",
+       "in": "formData",
+       "name": "users",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/calls/participants"
+   },
+   "/calls.update": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "`id` returned by the [`calls.add`](/methods/calls.add) method.",
+       "in": "formData",
+       "name": "id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The name of the Call.",
+       "in": "formData",
+       "name": "title",
+       "type": "string"
+      },
+      {
+       "description": "The URL required for a client to join the Call.",
+       "in": "formData",
+       "name": "join_url",
+       "type": "string"
+      },
+      {
+       "description": "When supplied, available Slack clients will attempt to directly launch the 3rd-party Call with this URL.",
+       "in": "formData",
+       "name": "desktop_app_join_url",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/calls"
+   },
+   "/chat.delete": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Timestamp of the message to be deleted.",
+       "in": "formData",
+       "name": "ts",
+       "type": "number"
+      },
+      {
+       "description": "Channel containing the message to be deleted.",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "Pass true to delete the message as the authed user with `chat:write:user` scope. [Bot users](/bot-users) in this context are considered authed users. If unused or false, the message will be deleted with `chat:write:bot` scope.",
+       "in": "formData",
+       "name": "as_user",
+       "type": "boolean"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/chat"
+   },
+   "/chat.deleteScheduledMessage": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Pass true to delete the message as the authed user with `chat:write:user` scope. [Bot users](/bot-users) in this context are considered authed users. If unused or false, the message will be deleted with `chat:write:bot` scope.",
+       "in": "formData",
+       "name": "as_user",
+       "type": "boolean"
+      },
+      {
+       "description": "The channel the scheduled_message is posting to",
+       "in": "formData",
+       "name": "channel",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "`scheduled_message_id` returned from call to chat.scheduleMessage",
+       "in": "formData",
+       "name": "scheduled_message_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/chat"
+   },
+   "/chat.getPermalink": {
+    "get": {
+     "parameters": [
+      {
+       "description": "The ID of the conversation or channel containing the message",
+       "in": "query",
+       "name": "channel",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "A message's `ts` value, uniquely identifying it within a channel",
+       "in": "query",
+       "name": "message_ts",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/chat"
+   },
+   "/chat.meMessage": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Channel to send message to. Can be a public channel, private group or IM channel. Can be an encoded ID, or a name.",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "Text of the message to send.",
+       "in": "formData",
+       "name": "text",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/chat"
+   },
+   "/chat.postEphemeral": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Pass true to post the message as the authed user. Defaults to true if the chat:write:bot scope is not included. Otherwise, defaults to false.",
+       "in": "formData",
+       "name": "as_user",
+       "type": "boolean"
+      },
+      {
+       "description": "A JSON-based array of structured attachments, presented as a URL-encoded string.",
+       "in": "formData",
+       "name": "attachments",
+       "type": "string"
+      },
+      {
+       "description": "A JSON-based array of structured blocks, presented as a URL-encoded string.",
+       "in": "formData",
+       "name": "blocks",
+       "type": "string"
+      },
+      {
+       "description": "Channel, private group, or IM channel to send message to. Can be an encoded ID, or a name.",
+       "in": "formData",
+       "name": "channel",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Emoji to use as the icon for this message. Overrides `icon_url`. Must be used in conjunction with `as_user` set to `false`, otherwise ignored. See [authorship](#authorship) below.",
+       "in": "formData",
+       "name": "icon_emoji",
+       "type": "string"
+      },
+      {
+       "description": "URL to an image to use as the icon for this message. Must be used in conjunction with `as_user` set to false, otherwise ignored. See [authorship](#authorship) below.",
+       "in": "formData",
+       "name": "icon_url",
+       "type": "string"
+      },
+      {
+       "description": "Find and link channel names and usernames.",
+       "in": "formData",
+       "name": "link_names",
+       "type": "boolean"
+      },
+      {
+       "description": "Change how messages are treated. Defaults to `none`. See [below](#formatting).",
+       "in": "formData",
+       "name": "parse",
+       "type": "string"
+      },
+      {
+       "description": "How this field works and whether it is required depends on other fields you use in your API call. [See below](#text_usage) for more detail.",
+       "in": "formData",
+       "name": "text",
+       "type": "string"
+      },
+      {
+       "description": "Provide another message's `ts` value to post this message in a thread. Avoid using a reply's `ts` value; use its parent's value instead. Ephemeral messages in threads are only shown if there is already an active thread.",
+       "in": "formData",
+       "name": "thread_ts",
+       "type": "string"
+      },
+      {
+       "description": "`id` of the user who will receive the ephemeral message. The user should be in the channel specified by the `channel` argument.",
+       "in": "formData",
+       "name": "user",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Set your bot's user name. Must be used in conjunction with `as_user` set to false, otherwise ignored. See [authorship](#authorship) below.",
+       "in": "formData",
+       "name": "username",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/chat"
+   },
+   "/chat.postMessage": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Pass true to post the message as the authed user, instead of as a bot. Defaults to false. See [authorship](#authorship) below.",
+       "in": "formData",
+       "name": "as_user",
+       "type": "string"
+      },
+      {
+       "description": "A JSON-based array of structured attachments, presented as a URL-encoded string.",
+       "in": "formData",
+       "name": "attachments",
+       "type": "string"
+      },
+      {
+       "description": "A JSON-based array of structured blocks, presented as a URL-encoded string.",
+       "in": "formData",
+       "name": "blocks",
+       "type": "string"
+      },
+      {
+       "description": "Channel, private group, or IM channel to send message to. Can be an encoded ID, or a name. See [below](#channels) for more details.",
+       "in": "formData",
+       "name": "channel",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Emoji to use as the icon for this message. Overrides `icon_url`. Must be used in conjunction with `as_user` set to `false`, otherwise ignored. See [authorship](#authorship) below.",
+       "in": "formData",
+       "name": "icon_emoji",
+       "type": "string"
+      },
+      {
+       "description": "URL to an image to use as the icon for this message. Must be used in conjunction with `as_user` set to false, otherwise ignored. See [authorship](#authorship) below.",
+       "in": "formData",
+       "name": "icon_url",
+       "type": "string"
+      },
+      {
+       "description": "Find and link channel names and usernames.",
+       "in": "formData",
+       "name": "link_names",
+       "type": "boolean"
+      },
+      {
+       "description": "Disable Slack markup parsing by setting to `false`. Enabled by default.",
+       "in": "formData",
+       "name": "mrkdwn",
+       "type": "boolean"
+      },
+      {
+       "description": "Change how messages are treated. Defaults to `none`. See [below](#formatting).",
+       "in": "formData",
+       "name": "parse",
+       "type": "string"
+      },
+      {
+       "description": "Used in conjunction with `thread_ts` and indicates whether reply should be made visible to everyone in the channel or conversation. Defaults to `false`.",
+       "in": "formData",
+       "name": "reply_broadcast",
+       "type": "boolean"
+      },
+      {
+       "description": "How this field works and whether it is required depends on other fields you use in your API call. [See below](#text_usage) for more detail.",
+       "in": "formData",
+       "name": "text",
+       "type": "string"
+      },
+      {
+       "description": "Provide another message's `ts` value to make this message a reply. Avoid using a reply's `ts` value; use its parent instead.",
+       "in": "formData",
+       "name": "thread_ts",
+       "type": "string"
+      },
+      {
+       "description": "Pass true to enable unfurling of primarily text-based content.",
+       "in": "formData",
+       "name": "unfurl_links",
+       "type": "boolean"
+      },
+      {
+       "description": "Pass false to disable unfurling of media content.",
+       "in": "formData",
+       "name": "unfurl_media",
+       "type": "boolean"
+      },
+      {
+       "description": "Set your bot's user name. Must be used in conjunction with `as_user` set to false, otherwise ignored. See [authorship](#authorship) below.",
+       "in": "formData",
+       "name": "username",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/chat"
+   },
+   "/chat.scheduleMessage": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Channel, private group, or DM channel to send message to. Can be an encoded ID, or a name. See [below](#channels) for more details.",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "How this field works and whether it is required depends on other fields you use in your API call. [See below](#text_usage) for more detail.",
+       "in": "formData",
+       "name": "text",
+       "type": "string"
+      },
+      {
+       "description": "Unix EPOCH timestamp of time in future to send the message.",
+       "in": "formData",
+       "name": "post_at",
+       "type": "string"
+      },
+      {
+       "description": "Change how messages are treated. Defaults to `none`. See [chat.postMessage](chat.postMessage#formatting).",
+       "in": "formData",
+       "name": "parse",
+       "type": "string"
+      },
+      {
+       "description": "Pass true to post the message as the authed user, instead of as a bot. Defaults to false. See [chat.postMessage](chat.postMessage#authorship).",
+       "in": "formData",
+       "name": "as_user",
+       "type": "boolean"
+      },
+      {
+       "description": "Find and link channel names and usernames.",
+       "in": "formData",
+       "name": "link_names",
+       "type": "boolean"
+      },
+      {
+       "description": "A JSON-based array of structured attachments, presented as a URL-encoded string.",
+       "in": "formData",
+       "name": "attachments",
+       "type": "string"
+      },
+      {
+       "description": "A JSON-based array of structured blocks, presented as a URL-encoded string.",
+       "in": "formData",
+       "name": "blocks",
+       "type": "string"
+      },
+      {
+       "description": "Pass true to enable unfurling of primarily text-based content.",
+       "in": "formData",
+       "name": "unfurl_links",
+       "type": "boolean"
+      },
+      {
+       "description": "Pass false to disable unfurling of media content.",
+       "in": "formData",
+       "name": "unfurl_media",
+       "type": "boolean"
+      },
+      {
+       "description": "Provide another message's `ts` value to make this message a reply. Avoid using a reply's `ts` value; use its parent instead.",
+       "in": "formData",
+       "name": "thread_ts",
+       "type": "number"
+      },
+      {
+       "description": "Used in conjunction with `thread_ts` and indicates whether reply should be made visible to everyone in the channel or conversation. Defaults to `false`.",
+       "in": "formData",
+       "name": "reply_broadcast",
+       "type": "boolean"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "properties": {
+         "message": {
+          "required": [
+           "type",
+           "text",
+           "bot_id"
+          ]
+         },
+         "post_at": {
+          "pattern": null,
+          "type": null
+         }
+        }
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/chat"
+   },
+   "/chat.scheduledMessages.list": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The channel of the scheduled messages",
+       "in": "query",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "A UNIX timestamp of the latest value in the time range",
+       "in": "query",
+       "name": "latest",
+       "type": "number"
+      },
+      {
+       "description": "A UNIX timestamp of the oldest value in the time range",
+       "in": "query",
+       "name": "oldest",
+       "type": "number"
+      },
+      {
+       "description": "Maximum number of original entries to return.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "For pagination purposes, this is the `cursor` value returned from a previous call to `chat.scheduledmessages.list` indicating where you want to start this call from.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "properties": {
+         "scheduled_messages": {
+          "items": {
+           "properties": {
+            "id": {
+             "pattern": null,
+             "type": null
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/chat/scheduledMessages"
+   },
+   "/chat.unfurl": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Channel ID of the message",
+       "in": "formData",
+       "name": "channel",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Timestamp of the message to add unfurl behavior to.",
+       "in": "formData",
+       "name": "ts",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "URL-encoded JSON map with keys set to URLs featured in the the message, pointing to their unfurl blocks or message attachments.",
+       "in": "formData",
+       "name": "unfurls",
+       "type": "string"
+      },
+      {
+       "description": "Provide a simply-formatted string to send as an ephemeral message to the user as invitation to authenticate further and enable full unfurling behavior",
+       "in": "formData",
+       "name": "user_auth_message",
+       "type": "string"
+      },
+      {
+       "description": "Set to `true` or `1` to indicate the user must install your Slack app to trigger unfurls for this domain",
+       "in": "formData",
+       "name": "user_auth_required",
+       "type": "boolean"
+      },
+      {
+       "description": "Send users to this custom URL where they will complete authentication in your app to fully trigger unfurling. Value should be properly URL-encoded.",
+       "in": "formData",
+       "name": "user_auth_url",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/chat"
+   },
+   "/chat.update": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Pass true to update the message as the authed user. [Bot users](/bot-users) in this context are considered authed users.",
+       "in": "formData",
+       "name": "as_user",
+       "type": "string"
+      },
+      {
+       "description": "A JSON-based array of structured attachments, presented as a URL-encoded string. This field is required when not presenting `text`. If you don't include this field, the message's previous `attachments` will be retained. To remove previous `attachments`, include an empty array for this field.",
+       "in": "formData",
+       "name": "attachments",
+       "type": "string"
+      },
+      {
+       "description": "A JSON-based array of [structured blocks](/block-kit/building), presented as a URL-encoded string. If you don't include this field, the message's previous `blocks` will be retained. To remove previous `blocks`, include an empty array for this field.",
+       "in": "formData",
+       "name": "blocks",
+       "type": "string"
+      },
+      {
+       "description": "Channel containing the message to be updated.",
+       "in": "formData",
+       "name": "channel",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Find and link channel names and usernames. Defaults to `none`. If you do not specify a value for this field, the original value set for the message will be overwritten with the default, `none`.",
+       "in": "formData",
+       "name": "link_names",
+       "type": "string"
+      },
+      {
+       "description": "Change how messages are treated. Defaults to `client`, unlike `chat.postMessage`. Accepts either `none` or `full`. If you do not specify a value for this field, the original value set for the message will be overwritten with the default, `client`.",
+       "in": "formData",
+       "name": "parse",
+       "type": "string"
+      },
+      {
+       "description": "New text for the message, using the [default formatting rules](/reference/surfaces/formatting). It's not required when presenting `blocks` or `attachments`.",
+       "in": "formData",
+       "name": "text",
+       "type": "string"
+      },
+      {
+       "description": "Timestamp of the message to be updated.",
+       "in": "formData",
+       "name": "ts",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/chat"
+   },
+   "/conversations.archive": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID of conversation to archive",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.close": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Conversation to close.",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.create": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Name of the public or private channel to create",
+       "in": "formData",
+       "name": "name",
+       "type": "string"
+      },
+      {
+       "description": "Create a private channel instead of a public one",
+       "in": "formData",
+       "name": "is_private",
+       "type": "boolean"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.history": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Conversation ID to fetch history for.",
+       "in": "query",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "End of time range of messages to include in results.",
+       "in": "query",
+       "name": "latest",
+       "type": "number"
+      },
+      {
+       "description": "Start of time range of messages to include in results.",
+       "in": "query",
+       "name": "oldest",
+       "type": "number"
+      },
+      {
+       "description": "Include messages with latest or oldest timestamp in results only when either timestamp is specified.",
+       "in": "query",
+       "name": "inclusive",
+       "type": "boolean"
+      },
+      {
+       "description": "The maximum number of items to return. Fewer than the requested number of items may be returned, even if the end of the users list hasn't been reached.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Paginate through collections of data by setting the `cursor` parameter to a `next_cursor` attribute returned by a previous request's `response_metadata`. Default value fetches the first \"page\" of the collection. See [pagination](/docs/pagination) for more detail.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "properties": {
+         "channel_actions_ts": {
+          "items": null
+         }
+        },
+        "required": [
+         "ok",
+         "messages",
+         "has_more",
+         "pin_count"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.info": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Conversation ID to learn more about",
+       "in": "query",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "Set this to `true` to receive the locale for this conversation. Defaults to `false`",
+       "in": "query",
+       "name": "include_locale",
+       "type": "boolean"
+      },
+      {
+       "description": "Set to `true` to include the member count for the specified conversation. Defaults to `false`",
+       "in": "query",
+       "name": "include_num_members",
+       "type": "boolean"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.invite": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The ID of the public or private channel to invite user(s) to.",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "A comma separated list of user IDs. Up to 1000 users may be listed.",
+       "in": "formData",
+       "name": "users",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.join": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID of conversation to join",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.kick": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID of conversation to remove user from.",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "User ID to be removed.",
+       "in": "formData",
+       "name": "user",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.leave": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Conversation to leave",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Set to `true` to exclude archived channels from the list",
+       "in": "query",
+       "name": "exclude_archived",
+       "type": "boolean"
+      },
+      {
+       "description": "Mix and match channel types by providing a comma-separated list of any combination of `public_channel`, `private_channel`, `mpim`, `im`",
+       "in": "query",
+       "name": "types",
+       "type": "string"
+      },
+      {
+       "description": "The maximum number of items to return. Fewer than the requested number of items may be returned, even if the end of the list hasn't been reached. Must be an integer no larger than 1000.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Paginate through collections of data by setting the `cursor` parameter to a `next_cursor` attribute returned by a previous request's `response_metadata`. Default value fetches the first \"page\" of the collection. See [pagination](/docs/pagination) for more detail.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.mark": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Channel or conversation to set the read cursor for.",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "Unique identifier of message you want marked as most recently seen in this conversation.",
+       "in": "formData",
+       "name": "ts",
+       "type": "number"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.members": {
+    "get": {
+     "parameters": [
+      {
+       "description": "ID of the conversation to retrieve members for",
+       "in": "query",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "The maximum number of items to return. Fewer than the requested number of items may be returned, even if the end of the users list hasn't been reached.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Paginate through collections of data by setting the `cursor` parameter to a `next_cursor` attribute returned by a previous request's `response_metadata`. Default value fetches the first \"page\" of the collection. See [pagination](/docs/pagination) for more detail.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.open": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Resume a conversation by supplying an `im` or `mpim`'s ID. Or provide the `users` field instead.",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "Comma separated lists of users. If only one user is included, this creates a 1:1 DM.  The ordering of the users is preserved whenever a multi-person direct message is returned. Supply a `channel` when not supplying `users`.",
+       "in": "formData",
+       "name": "users",
+       "type": "string"
+      },
+      {
+       "description": "Boolean, indicates you want the full IM channel definition in the response.",
+       "in": "formData",
+       "name": "return_im",
+       "type": "boolean"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "properties": {
+         "channel": {
+          "items": null,
+          "type": "object",
+          "properties": {
+           "created": {
+            "type": "string"
+           },
+           "id": {
+            "$ref": "#/definitions/defs_dm_id"
+           },
+           "is_im": {
+            "type": "boolean"
+           },
+           "is_open": {
+            "type": "boolean"
+           },
+           "last_read": {
+            "$ref": "#/definitions/defs_ts"
+           },
+           "latest": {
+            "$ref": "#/definitions/objs_message"
+           },
+           "unread_count": {
+            "type": "number"
+           },
+           "unread_count_display": {
+            "type": "number"
+           },
+           "user": {
+            "$ref": "#/definitions/defs_user_id"
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.rename": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID of conversation to rename",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "New name for conversation.",
+       "in": "formData",
+       "name": "name",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.replies": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Conversation ID to fetch thread from.",
+       "in": "query",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "Unique identifier of a thread's parent message. `ts` must be the timestamp of an existing message with 0 or more replies. If there are no replies then just the single message referenced by `ts` will return - it is just an ordinary, unthreaded message.",
+       "in": "query",
+       "name": "ts",
+       "type": "number"
+      },
+      {
+       "description": "End of time range of messages to include in results.",
+       "in": "query",
+       "name": "latest",
+       "type": "number"
+      },
+      {
+       "description": "Start of time range of messages to include in results.",
+       "in": "query",
+       "name": "oldest",
+       "type": "number"
+      },
+      {
+       "description": "Include messages with latest or oldest timestamp in results only when either timestamp is specified.",
+       "in": "query",
+       "name": "inclusive",
+       "type": "boolean"
+      },
+      {
+       "description": "The maximum number of items to return. Fewer than the requested number of items may be returned, even if the end of the users list hasn't been reached.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Paginate through collections of data by setting the `cursor` parameter to a `next_cursor` attribute returned by a previous request's `response_metadata`. Default value fetches the first \"page\" of the collection. See [pagination](/docs/pagination) for more detail.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "properties": {
+         "messages": {
+          "items": {
+           "items": null,
+           "type": "object",
+           "properties": {
+            "last_read": {
+             "$ref": "#/definitions/defs_ts"
+            },
+            "latest_reply": {
+             "$ref": "#/definitions/defs_ts"
+            },
+            "reply_count": {
+             "type": "integer"
+            },
+            "reply_users": {
+             "items": {
+              "$ref": "#/definitions/defs_user_id"
+             },
+             "type": "array",
+             "uniqueItems": true
+            },
+            "reply_users_count": {
+             "type": "integer"
+            },
+            "source_team": {
+             "$ref": "#/definitions/defs_team"
+            },
+            "subscribed": {
+             "type": "boolean"
+            },
+            "team": {
+             "$ref": "#/definitions/defs_team"
+            },
+            "text": {
+             "type": "string"
+            },
+            "thread_ts": {
+             "$ref": "#/definitions/defs_ts"
+            },
+            "ts": {
+             "$ref": "#/definitions/defs_ts"
+            },
+            "type": {
+             "type": "string"
+            },
+            "unread_count": {
+             "type": "integer"
+            },
+            "user": {
+             "$ref": "#/definitions/defs_user_id"
+            },
+            "user_profile": {
+             "$ref": "#/definitions/objs_user_profile_short"
+            },
+            "user_team": {
+             "$ref": "#/definitions/defs_team"
+            },
+            "is_starred": {
+             "type": "boolean"
+            },
+            "parent_user_id": {
+             "$ref": "#/definitions/defs_user_id"
+            }
+           },
+           "required": [
+            "type",
+            "user",
+            "text",
+            "thread_ts",
+            "ts"
+           ]
+          }
+         }
+        }
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.setPurpose": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Conversation to set the purpose of",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "A new, specialer purpose",
+       "in": "formData",
+       "name": "purpose",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.setTopic": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Conversation to set the topic of",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "The new topic string. Does not support formatting or linkification.",
+       "in": "formData",
+       "name": "topic",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/conversations.unarchive": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID of conversation to unarchive",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/conversations"
+   },
+   "/dialog.open": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The dialog definition. This must be a JSON-encoded string.",
+       "in": "query",
+       "name": "dialog",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Exchange a trigger to post to the user.",
+       "in": "query",
+       "name": "trigger_id",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/dialog"
+   },
+   "/dnd.endDnd": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [],
+     "x-refused-success": true
+    },
+    "x-place": "/dnd"
+   },
+   "/dnd.endSnooze": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/dnd"
+   },
+   "/dnd.info": {
+    "get": {
+     "parameters": [
+      {
+       "description": "User to fetch status for (defaults to current user)",
+       "in": "query",
+       "name": "user",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/dnd"
+   },
+   "/dnd.setSnooze": {
+    "post": {
+     "parameters": [
+      {
+       "description": "Number of minutes, from now, to snooze until.",
+       "in": "formData",
+       "name": "num_minutes",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/dnd"
+   },
+   "/dnd.teamInfo": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Comma-separated list of users to fetch Do Not Disturb status for",
+       "in": "query",
+       "name": "users",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/dnd"
+   },
+   "/emoji.list": {
+    "get": {
+     "parameters": [],
+     "x-refused-success": true
+    },
+    "x-place": "/emoji"
+   },
+   "/files.comments.delete": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "File to delete a comment from.",
+       "in": "formData",
+       "name": "file",
+       "type": "string"
+      },
+      {
+       "description": "The comment to delete.",
+       "in": "formData",
+       "name": "id",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/files/comments"
+   },
+   "/files.delete": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "ID of file to delete.",
+       "in": "formData",
+       "name": "file",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/files"
+   },
+   "/files.info": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Specify a file by providing its ID.",
+       "in": "query",
+       "name": "file",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "count",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "page",
+       "type": "string"
+      },
+      {
+       "description": "The maximum number of items to return. Fewer than the requested number of items may be returned, even if the end of the list hasn't been reached.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Parameter for pagination. File comments are paginated for a single file. Set `cursor` equal to the `next_cursor` attribute returned by the previous request's `response_metadata`. This parameter is optional, but pagination is mandatory: the default value simply fetches the first \"page\" of the collection of comments. See [pagination](/docs/pagination) for more details.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "properties": {
+         "content_html": {
+          "type": null
+         }
+        }
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/files"
+   },
+   "/files.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Filter files created by a single user.",
+       "in": "query",
+       "name": "user",
+       "type": "string"
+      },
+      {
+       "description": "Filter files appearing in a specific channel, indicated by its ID.",
+       "in": "query",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "Filter files created after this timestamp (inclusive).",
+       "in": "query",
+       "name": "ts_from",
+       "type": "number"
+      },
+      {
+       "description": "Filter files created before this timestamp (inclusive).",
+       "in": "query",
+       "name": "ts_to",
+       "type": "number"
+      },
+      {
+       "description": "Filter files by type ([see below](#file_types)). You can pass multiple values in the types argument, like `types=spaces,snippets`.The default value is `all`, which does not filter the list.",
+       "in": "query",
+       "name": "types",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "count",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "page",
+       "type": "string"
+      },
+      {
+       "description": "Show truncated file info for files hidden due to being too old, and the team who owns the file being over the file limit.",
+       "in": "query",
+       "name": "show_files_hidden_by_limit",
+       "type": "boolean"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/files"
+   },
+   "/files.remote.add": {
+    "post": {
+     "parameters": [
+      {
+       "description": "Creator defined GUID for the file.",
+       "in": "formData",
+       "name": "external_id",
+       "type": "string"
+      },
+      {
+       "description": "Title of the file being shared.",
+       "in": "formData",
+       "name": "title",
+       "type": "string"
+      },
+      {
+       "description": "type of file",
+       "in": "formData",
+       "name": "filetype",
+       "type": "string"
+      },
+      {
+       "description": "URL of the remote file.",
+       "in": "formData",
+       "name": "external_url",
+       "type": "string"
+      },
+      {
+       "description": "Preview of the document via `multipart/form-data`.",
+       "in": "formData",
+       "name": "preview_image",
+       "type": "string"
+      },
+      {
+       "description": "A text file (txt, pdf, doc, etc.) containing textual search terms that are used to improve discovery of the remote file.",
+       "in": "formData",
+       "name": "indexable_file_contents",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/files/remote"
+   },
+   "/files.remote.info": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Specify a file by providing its ID.",
+       "in": "query",
+       "name": "file",
+       "type": "string"
+      },
+      {
+       "description": "Creator defined GUID for the file.",
+       "in": "query",
+       "name": "external_id",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/files/remote"
+   },
+   "/files.remote.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Filter files appearing in a specific channel, indicated by its ID.",
+       "in": "query",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "Filter files created after this timestamp (inclusive).",
+       "in": "query",
+       "name": "ts_from",
+       "type": "number"
+      },
+      {
+       "description": "Filter files created before this timestamp (inclusive).",
+       "in": "query",
+       "name": "ts_to",
+       "type": "number"
+      },
+      {
+       "description": "The maximum number of items to return.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Paginate through collections of data by setting the `cursor` parameter to a `next_cursor` attribute returned by a previous request's `response_metadata`. Default value fetches the first \"page\" of the collection. See [pagination](/docs/pagination) for more detail.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/files/remote"
+   },
+   "/files.remote.remove": {
+    "post": {
+     "parameters": [
+      {
+       "description": "Specify a file by providing its ID.",
+       "in": "formData",
+       "name": "file",
+       "type": "string"
+      },
+      {
+       "description": "Creator defined GUID for the file.",
+       "in": "formData",
+       "name": "external_id",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/files/remote"
+   },
+   "/files.remote.share": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Specify a file registered with Slack by providing its ID. Either this field or `external_id` or both are required.",
+       "in": "query",
+       "name": "file",
+       "type": "string"
+      },
+      {
+       "description": "The globally unique identifier (GUID) for the file, as set by the app registering the file with Slack.  Either this field or `file` or both are required.",
+       "in": "query",
+       "name": "external_id",
+       "type": "string"
+      },
+      {
+       "description": "Comma-separated list of channel IDs where the file will be shared.",
+       "in": "query",
+       "name": "channels",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/files/remote"
+   },
+   "/files.remote.update": {
+    "post": {
+     "parameters": [
+      {
+       "description": "Specify a file by providing its ID.",
+       "in": "formData",
+       "name": "file",
+       "type": "string"
+      },
+      {
+       "description": "Creator defined GUID for the file.",
+       "in": "formData",
+       "name": "external_id",
+       "type": "string"
+      },
+      {
+       "description": "Title of the file being shared.",
+       "in": "formData",
+       "name": "title",
+       "type": "string"
+      },
+      {
+       "description": "type of file",
+       "in": "formData",
+       "name": "filetype",
+       "type": "string"
+      },
+      {
+       "description": "URL of the remote file.",
+       "in": "formData",
+       "name": "external_url",
+       "type": "string"
+      },
+      {
+       "description": "Preview of the document via `multipart/form-data`.",
+       "in": "formData",
+       "name": "preview_image",
+       "type": "string"
+      },
+      {
+       "description": "File containing contents that can be used to improve searchability for the remote file.",
+       "in": "formData",
+       "name": "indexable_file_contents",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/files/remote"
+   },
+   "/files.revokePublicURL": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "File to revoke",
+       "in": "formData",
+       "name": "file",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/files"
+   },
+   "/files.sharedPublicURL": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "File to share",
+       "in": "formData",
+       "name": "file",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/files"
+   },
+   "/files.upload": {
+    "post": {
+     "parameters": [
+      {
+       "description": "File contents via `multipart/form-data`. If omitting this parameter, you must submit `content`.",
+       "in": "formData",
+       "name": "file",
+       "type": "string"
+      },
+      {
+       "description": "File contents via a POST variable. If omitting this parameter, you must provide a `file`.",
+       "in": "formData",
+       "name": "content",
+       "type": "string"
+      },
+      {
+       "description": "A [file type](/types/file#file_types) identifier.",
+       "in": "formData",
+       "name": "filetype",
+       "type": "string"
+      },
+      {
+       "description": "Filename of file.",
+       "in": "formData",
+       "name": "filename",
+       "type": "string"
+      },
+      {
+       "description": "Title of file.",
+       "in": "formData",
+       "name": "title",
+       "type": "string"
+      },
+      {
+       "description": "The message text introducing the file in specified `channels`.",
+       "in": "formData",
+       "name": "initial_comment",
+       "type": "string"
+      },
+      {
+       "description": "Comma-separated list of channel names or IDs where the file will be shared.",
+       "in": "formData",
+       "name": "channels",
+       "type": "string"
+      },
+      {
+       "description": "Provide another message's `ts` value to upload this file as a reply. Never use a reply's `ts` value; use its parent instead.",
+       "in": "formData",
+       "name": "thread_ts",
+       "type": "number"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/files"
+   },
+   "/migration.exchange": {
+    "get": {
+     "parameters": [
+      {
+       "description": "A comma-separated list of user ids, up to 400 per request",
+       "in": "query",
+       "name": "users",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Specify team_id starts with `T` in case of Org Token",
+       "in": "query",
+       "name": "team_id",
+       "type": "string"
+      },
+      {
+       "description": "Specify `true` to convert `W` global user IDs to workspace-specific `U` IDs. Defaults to `false`.",
+       "in": "query",
+       "name": "to_old",
+       "type": "boolean"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/migration"
+   },
+   "/oauth.access": {
+    "get": {
+     "responses": {
+      "200": {
+       "schema": {
+        "required": null
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/oauth"
+   },
+   "/oauth.token": {
+    "get": {
+     "x-refused-success": true
+    },
+    "x-place": "/oauth"
+   },
+   "/oauth.v2.access": {
+    "get": {
+     "x-refused-success": true
+    },
+    "x-place": "/oauth/v2"
+   },
+   "/pins.add": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Channel to pin the item in.",
+       "in": "formData",
+       "name": "channel",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Timestamp of the message to pin.",
+       "in": "formData",
+       "name": "timestamp",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/pins"
+   },
+   "/pins.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Channel to get pinned items for.",
+       "in": "query",
+       "name": "channel",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "items": null,
+        "type": "object",
+        "properties": {
+         "items": {
+          "type": "array",
+          "uniqueItems": true,
+          "items": {
+           "type": "object",
+           "properties": {
+            "created": {
+             "type": "integer"
+            },
+            "created_by": {
+             "$ref": "#/definitions/defs_user_id"
+            },
+            "file": {
+             "$ref": "#/definitions/objs_file"
+            },
+            "type": {
+             "type": "string"
+            },
+            "channel": {
+             "$ref": "#/definitions/defs_channel"
+            },
+            "message": {
+             "$ref": "#/definitions/objs_message"
+            }
+           }
+          }
+         },
+         "ok": {
+          "$ref": "#/definitions/defs_ok_true"
+         },
+         "count": {
+          "type": "integer"
+         }
+        },
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/pins"
+   },
+   "/pins.remove": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Channel where the item is pinned to.",
+       "in": "formData",
+       "name": "channel",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Timestamp of the message to un-pin.",
+       "in": "formData",
+       "name": "timestamp",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/pins"
+   },
+   "/reactions.add": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Channel where the message to add reaction to was posted.",
+       "in": "formData",
+       "name": "channel",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Reaction (emoji) name.",
+       "in": "formData",
+       "name": "name",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Timestamp of the message to add reaction to.",
+       "in": "formData",
+       "name": "timestamp",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/reactions"
+   },
+   "/reactions.get": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Channel where the message to get reactions for was posted.",
+       "in": "query",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "File to get reactions for.",
+       "in": "query",
+       "name": "file",
+       "type": "string"
+      },
+      {
+       "description": "File comment to get reactions for.",
+       "in": "query",
+       "name": "file_comment",
+       "type": "string"
+      },
+      {
+       "description": "If true always return the complete reaction list.",
+       "in": "query",
+       "name": "full",
+       "type": "boolean"
+      },
+      {
+       "description": "Timestamp of the message to get reactions for.",
+       "in": "query",
+       "name": "timestamp",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "items": null,
+        "properties": {
+         "channel": {
+          "$ref": "#/definitions/defs_channel"
+         },
+         "message": {
+          "$ref": "#/definitions/objs_message"
+         },
+         "ok": {
+          "$ref": "#/definitions/defs_ok_true"
+         },
+         "type": {
+          "type": "string"
+         },
+         "file": {
+          "$ref": "#/definitions/objs_file"
+         },
+         "comment": {
+          "$ref": "#/definitions/objs_comment"
+         }
+        },
+        "required": [
+         "ok",
+         "type"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/reactions"
+   },
+   "/reactions.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Show reactions made by this user. Defaults to the authed user.",
+       "in": "query",
+       "name": "user",
+       "type": "string"
+      },
+      {
+       "description": "If true always return the complete reaction list.",
+       "in": "query",
+       "name": "full",
+       "type": "boolean"
+      },
+      {
+       "in": "query",
+       "name": "count",
+       "type": "integer"
+      },
+      {
+       "in": "query",
+       "name": "page",
+       "type": "integer"
+      },
+      {
+       "description": "Parameter for pagination. Set `cursor` equal to the `next_cursor` attribute returned by the previous request's `response_metadata`. This parameter is optional, but pagination is mandatory: the default value simply fetches the first \"page\" of the collection. See [pagination](/docs/pagination) for more details.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "description": "The maximum number of items to return. Fewer than the requested number of items may be returned, even if the end of the list hasn't been reached.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "properties": {
+         "items": {
+          "items": {
+           "items": null,
+           "type": "object",
+           "properties": {
+            "channel": {
+             "$ref": "#/definitions/defs_channel"
+            },
+            "message": {
+             "$ref": "#/definitions/objs_message"
+            },
+            "type": {
+             "type": "string"
+            },
+            "file": {
+             "$ref": "#/definitions/objs_file"
+            },
+            "comment": {
+             "$ref": "#/definitions/objs_comment"
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/reactions"
+   },
+   "/reactions.remove": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Reaction (emoji) name.",
+       "in": "formData",
+       "name": "name",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "File to remove reaction from.",
+       "in": "formData",
+       "name": "file",
+       "type": "string"
+      },
+      {
+       "description": "File comment to remove reaction from.",
+       "in": "formData",
+       "name": "file_comment",
+       "type": "string"
+      },
+      {
+       "description": "Channel where the message to remove reaction from was posted.",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "Timestamp of the message to remove reaction from.",
+       "in": "formData",
+       "name": "timestamp",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/reactions"
+   },
+   "/reminders.add": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The content of the reminder",
+       "in": "formData",
+       "name": "text",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "When this reminder should happen: the Unix timestamp (up to five years from now), the number of seconds until the reminder (if within 24 hours), or a natural language description (Ex. \"in 15 minutes,\" or \"every Thursday\")",
+       "in": "formData",
+       "name": "time",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "The user who will receive the reminder. If no user is specified, the reminder will go to user who created it.",
+       "in": "formData",
+       "name": "user",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/reminders"
+   },
+   "/reminders.complete": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The ID of the reminder to be marked as complete",
+       "in": "formData",
+       "name": "reminder",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/reminders"
+   },
+   "/reminders.delete": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "The ID of the reminder",
+       "in": "formData",
+       "name": "reminder",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/reminders"
+   },
+   "/reminders.info": {
+    "get": {
+     "parameters": [
+      {
+       "description": "The ID of the reminder",
+       "in": "query",
+       "name": "reminder",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/reminders"
+   },
+   "/reminders.list": {
+    "get": {
+     "parameters": [],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/reminders"
+   },
+   "/rtm.connect": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Batch presence deliveries via subscription. Enabling changes the shape of `presence_change` events. See [batch presence](/docs/presence-and-status#batching).",
+       "in": "query",
+       "name": "batch_presence_aware",
+       "type": "boolean"
+      },
+      {
+       "description": "Only deliver presence events when requested by subscription. See [presence subscriptions](/docs/presence-and-status#subscriptions).",
+       "in": "query",
+       "name": "presence_sub",
+       "type": "boolean"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/rtm"
+   },
+   "/search.messages": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Pass the number of results you want per \"page\". Maximum of `100`.",
+       "in": "query",
+       "name": "count",
+       "type": "integer"
+      },
+      {
+       "description": "Pass a value of `true` to enable query highlight markers (see below).",
+       "in": "query",
+       "name": "highlight",
+       "type": "boolean"
+      },
+      {
+       "in": "query",
+       "name": "page",
+       "type": "integer"
+      },
+      {
+       "description": "Search query.",
+       "in": "query",
+       "name": "query",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Return matches sorted by either `score` or `timestamp`.",
+       "in": "query",
+       "name": "sort",
+       "type": "string"
+      },
+      {
+       "description": "Change sort direction to ascending (`asc`) or descending (`desc`).",
+       "in": "query",
+       "name": "sort_dir",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/search"
+   },
+   "/stars.add": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Channel to add star to, or channel where the message to add star to was posted (used with `timestamp`).",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "File to add star to.",
+       "in": "formData",
+       "name": "file",
+       "type": "string"
+      },
+      {
+       "description": "File comment to add star to.",
+       "in": "formData",
+       "name": "file_comment",
+       "type": "string"
+      },
+      {
+       "description": "Timestamp of the message to add star to.",
+       "in": "formData",
+       "name": "timestamp",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/stars"
+   },
+   "/stars.list": {
+    "get": {
+     "parameters": [
+      {
+       "in": "query",
+       "name": "count",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "page",
+       "type": "string"
+      },
+      {
+       "description": "Parameter for pagination. Set `cursor` equal to the `next_cursor` attribute returned by the previous request's `response_metadata`. This parameter is optional, but pagination is mandatory: the default value simply fetches the first \"page\" of the collection. See [pagination](/docs/pagination) for more details.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "description": "The maximum number of items to return. Fewer than the requested number of items may be returned, even if the end of the list hasn't been reached.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "properties": {
+         "items": {
+          "items": {
+           "items": null,
+           "type": "object",
+           "properties": {
+            "channel": {},
+            "date_create": {
+             "type": "integer"
+            },
+            "message": {
+             "$ref": "#/definitions/objs_message"
+            },
+            "type": {
+             "type": "string"
+            },
+            "file": {
+             "$ref": "#/definitions/objs_file"
+            },
+            "comment": {
+             "$ref": "#/definitions/objs_comment"
+            }
+           },
+           "required": [
+            "type",
+            "date_create"
+           ]
+          }
+         }
+        },
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/stars"
+   },
+   "/stars.remove": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Channel to remove star from, or channel where the message to remove star from was posted (used with `timestamp`).",
+       "in": "formData",
+       "name": "channel",
+       "type": "string"
+      },
+      {
+       "description": "File to remove star from.",
+       "in": "formData",
+       "name": "file",
+       "type": "string"
+      },
+      {
+       "description": "File comment to remove star from.",
+       "in": "formData",
+       "name": "file_comment",
+       "type": "string"
+      },
+      {
+       "description": "Timestamp of the message to remove star from.",
+       "in": "formData",
+       "name": "timestamp",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/stars"
+   },
+   "/team.accessLogs": {
+    "get": {
+     "parameters": [
+      {
+       "description": "End of time range of logs to include in results (inclusive).",
+       "in": "query",
+       "name": "before",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "count",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "page",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "properties": {
+         "logins": {
+          "items": {
+           "properties": {
+            "country": {
+             "type": "string",
+             "x-nullable": true
+            },
+            "ip": {
+             "type": "string",
+             "x-nullable": true
+            },
+            "isp": {
+             "type": "string",
+             "x-nullable": true
+            },
+            "region": {
+             "type": "string",
+             "x-nullable": true
+            }
+           }
+          }
+         }
+        }
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/team"
+   },
+   "/team.billableInfo": {
+    "get": {
+     "parameters": [
+      {
+       "description": "A user to retrieve the billable information for. Defaults to all users.",
+       "in": "query",
+       "name": "user",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/team"
+   },
+   "/team.info": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Team to get info on, if omitted, will return information about the current team. Will only return team that the authenticated token is allowed to see through external shared channels",
+       "in": "query",
+       "name": "team",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/team"
+   },
+   "/team.integrationLogs": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Filter logs to this Slack app. Defaults to all logs.",
+       "in": "query",
+       "name": "app_id",
+       "type": "string"
+      },
+      {
+       "description": "Filter logs with this change type. Defaults to all logs.",
+       "in": "query",
+       "name": "change_type",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "count",
+       "type": "string"
+      },
+      {
+       "in": "query",
+       "name": "page",
+       "type": "string"
+      },
+      {
+       "description": "Filter logs to this service. Defaults to all logs.",
+       "in": "query",
+       "name": "service_id",
+       "type": "string"
+      },
+      {
+       "description": "Filter logs generated by this user\u2019s actions. Defaults to all logs.",
+       "in": "query",
+       "name": "user",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/team"
+   },
+   "/team.profile.get": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Filter by visibility.",
+       "in": "query",
+       "name": "visibility",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/team/profile"
+   },
+   "/usergroups.create": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "A comma separated string of encoded channel IDs for which the User Group uses as a default.",
+       "in": "formData",
+       "name": "channels",
+       "type": "string"
+      },
+      {
+       "description": "A short description of the User Group.",
+       "in": "formData",
+       "name": "description",
+       "type": "string"
+      },
+      {
+       "description": "A mention handle. Must be unique among channels, users and User Groups.",
+       "in": "formData",
+       "name": "handle",
+       "type": "string"
+      },
+      {
+       "description": "Include the number of users in each User Group.",
+       "in": "formData",
+       "name": "include_count",
+       "type": "boolean"
+      },
+      {
+       "description": "A name for the User Group. Must be unique among User Groups.",
+       "in": "formData",
+       "name": "name",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/usergroups"
+   },
+   "/usergroups.disable": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Include the number of users in the User Group.",
+       "in": "formData",
+       "name": "include_count",
+       "type": "boolean"
+      },
+      {
+       "description": "The encoded ID of the User Group to disable.",
+       "in": "formData",
+       "name": "usergroup",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/usergroups"
+   },
+   "/usergroups.enable": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Include the number of users in the User Group.",
+       "in": "formData",
+       "name": "include_count",
+       "type": "boolean"
+      },
+      {
+       "description": "The encoded ID of the User Group to enable.",
+       "in": "formData",
+       "name": "usergroup",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/usergroups"
+   },
+   "/usergroups.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Include the list of users for each User Group.",
+       "in": "query",
+       "name": "include_users",
+       "type": "boolean"
+      },
+      {
+       "description": "Include the number of users in each User Group.",
+       "in": "query",
+       "name": "include_count",
+       "type": "boolean"
+      },
+      {
+       "description": "Include disabled User Groups.",
+       "in": "query",
+       "name": "include_disabled",
+       "type": "boolean"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/usergroups"
+   },
+   "/usergroups.update": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "A mention handle. Must be unique among channels, users and User Groups.",
+       "in": "formData",
+       "name": "handle",
+       "type": "string"
+      },
+      {
+       "description": "A short description of the User Group.",
+       "in": "formData",
+       "name": "description",
+       "type": "string"
+      },
+      {
+       "description": "A comma separated string of encoded channel IDs for which the User Group uses as a default.",
+       "in": "formData",
+       "name": "channels",
+       "type": "string"
+      },
+      {
+       "description": "Include the number of users in the User Group.",
+       "in": "formData",
+       "name": "include_count",
+       "type": "boolean"
+      },
+      {
+       "description": "The encoded ID of the User Group to update.",
+       "in": "formData",
+       "name": "usergroup",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "A name for the User Group. Must be unique among User Groups.",
+       "in": "formData",
+       "name": "name",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/usergroups"
+   },
+   "/usergroups.users.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Allow results that involve disabled User Groups.",
+       "in": "query",
+       "name": "include_disabled",
+       "type": "boolean"
+      },
+      {
+       "description": "The encoded ID of the User Group to update.",
+       "in": "query",
+       "name": "usergroup",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/usergroups/users"
+   },
+   "/usergroups.users.update": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Include the number of users in the User Group.",
+       "in": "formData",
+       "name": "include_count",
+       "type": "boolean"
+      },
+      {
+       "description": "The encoded ID of the User Group to update.",
+       "in": "formData",
+       "name": "usergroup",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "A comma separated string of encoded user IDs that represent the entire list of users for the User Group.",
+       "in": "formData",
+       "name": "users",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/usergroups/users"
+   },
+   "/users.conversations": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Browse conversations by a specific user ID's membership. Non-public channels are restricted to those where the calling user shares membership.",
+       "in": "query",
+       "name": "user",
+       "type": "string"
+      },
+      {
+       "description": "Mix and match channel types by providing a comma-separated list of any combination of `public_channel`, `private_channel`, `mpim`, `im`",
+       "in": "query",
+       "name": "types",
+       "type": "string"
+      },
+      {
+       "description": "Set to `true` to exclude archived channels from the list",
+       "in": "query",
+       "name": "exclude_archived",
+       "type": "boolean"
+      },
+      {
+       "description": "The maximum number of items to return. Fewer than the requested number of items may be returned, even if the end of the list hasn't been reached. Must be an integer no larger than 1000.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Paginate through collections of data by setting the `cursor` parameter to a `next_cursor` attribute returned by a previous request's `response_metadata`. Default value fetches the first \"page\" of the collection. See [pagination](/docs/pagination) for more detail.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/users"
+   },
+   "/users.deletePhoto": {
+    "post": {
+     "parameters": [],
+     "x-refused-success": true
+    },
+    "x-place": "/users"
+   },
+   "/users.getPresence": {
+    "get": {
+     "parameters": [
+      {
+       "description": "User to get presence info on. Defaults to the authed user.",
+       "in": "query",
+       "name": "user",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/users"
+   },
+   "/users.identity": {
+    "get": {
+     "parameters": [],
+     "responses": {
+      "200": {
+       "schema": {
+        "items": null,
+        "type": "object",
+        "properties": {
+         "ok": {
+          "$ref": "#/definitions/defs_ok_true"
+         },
+         "team": {
+          "type": "object",
+          "properties": {
+           "id": {
+            "$ref": "#/definitions/defs_team"
+           },
+           "domain": {
+            "type": "string"
+           },
+           "image_102": {
+            "format": "url",
+            "type": "string"
+           },
+           "image_132": {
+            "format": "url",
+            "type": "string"
+           },
+           "image_230": {
+            "format": "url",
+            "type": "string"
+           },
+           "image_34": {
+            "format": "url",
+            "type": "string"
+           },
+           "image_44": {
+            "format": "url",
+            "type": "string"
+           },
+           "image_68": {
+            "format": "url",
+            "type": "string"
+           },
+           "image_88": {
+            "format": "url",
+            "type": "string"
+           },
+           "image_default": {
+            "type": "boolean"
+           },
+           "name": {
+            "type": "string"
+           }
+          },
+          "required": [
+           "id"
+          ]
+         },
+         "user": {
+          "type": "object",
+          "properties": {
+           "id": {
+            "$ref": "#/definitions/defs_user_id"
+           },
+           "name": {
+            "type": "string"
+           },
+           "email": {
+            "format": "email",
+            "type": "string"
+           },
+           "image_192": {
+            "format": "url",
+            "type": "string"
+           },
+           "image_24": {
+            "format": "url",
+            "type": "string"
+           },
+           "image_32": {
+            "format": "url",
+            "type": "string"
+           },
+           "image_48": {
+            "format": "url",
+            "type": "string"
+           },
+           "image_512": {
+            "format": "url",
+            "type": "string"
+           },
+           "image_72": {
+            "format": "url",
+            "type": "string"
+           }
+          },
+          "required": [
+           "name",
+           "id"
+          ]
+         }
+        },
+        "required": [
+         "ok",
+         "user",
+         "team"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/users"
+   },
+   "/users.info": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Set this to `true` to receive the locale for this user. Defaults to `false`",
+       "in": "query",
+       "name": "include_locale",
+       "type": "boolean"
+      },
+      {
+       "description": "User to get info on",
+       "in": "query",
+       "name": "user",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/users"
+   },
+   "/users.list": {
+    "get": {
+     "parameters": [
+      {
+       "description": "The maximum number of items to return. Fewer than the requested number of items may be returned, even if the end of the users list hasn't been reached. Providing no `limit` value will result in Slack attempting to deliver you the entire result set. If the collection is too large you may experience `limit_required` or HTTP 500 errors.",
+       "in": "query",
+       "name": "limit",
+       "type": "integer"
+      },
+      {
+       "description": "Paginate through collections of data by setting the `cursor` parameter to a `next_cursor` attribute returned by a previous request's `response_metadata`. Default value fetches the first \"page\" of the collection. See [pagination](/docs/pagination) for more detail.",
+       "in": "query",
+       "name": "cursor",
+       "type": "string"
+      },
+      {
+       "description": "Set this to `true` to receive the locale for users. Defaults to `false`",
+       "in": "query",
+       "name": "include_locale",
+       "type": "boolean"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/users"
+   },
+   "/users.lookupByEmail": {
+    "get": {
+     "parameters": [
+      {
+       "description": "An email address belonging to a user in the workspace",
+       "in": "query",
+       "name": "email",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/users"
+   },
+   "/users.profile.get": {
+    "get": {
+     "parameters": [
+      {
+       "description": "Include labels for each ID in custom profile fields",
+       "in": "query",
+       "name": "include_labels",
+       "type": "boolean"
+      },
+      {
+       "description": "User to retrieve profile info for",
+       "in": "query",
+       "name": "user",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/users/profile"
+   },
+   "/users.profile.set": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Name of a single key to set. Usable only if `profile` is not passed.",
+       "in": "formData",
+       "name": "name",
+       "type": "string"
+      },
+      {
+       "description": "Collection of key:value pairs presented as a URL-encoded JSON hash. At most 50 fields may be set. Each field name is limited to 255 characters.",
+       "in": "formData",
+       "name": "profile",
+       "type": "string"
+      },
+      {
+       "description": "ID of user to change. This argument may only be specified by team admins on paid teams.",
+       "in": "formData",
+       "name": "user",
+       "type": "string"
+      },
+      {
+       "description": "Value to set a single key to. Usable only if `profile` is not passed.",
+       "in": "formData",
+       "name": "value",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok",
+         "profile"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/users/profile"
+   },
+   "/users.setActive": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [],
+     "x-refused-success": true
+    },
+    "x-place": "/users"
+   },
+   "/users.setPhoto": {
+    "post": {
+     "parameters": [
+      {
+       "description": "Width/height of crop box (always square)",
+       "in": "formData",
+       "name": "crop_w",
+       "type": "string"
+      },
+      {
+       "description": "X coordinate of top-left corner of crop box",
+       "in": "formData",
+       "name": "crop_x",
+       "type": "string"
+      },
+      {
+       "description": "Y coordinate of top-left corner of crop box",
+       "in": "formData",
+       "name": "crop_y",
+       "type": "string"
+      },
+      {
+       "description": "File contents via `multipart/form-data`.",
+       "in": "formData",
+       "name": "image",
+       "type": "string"
+      }
+     ],
+     "responses": {
+      "200": {
+       "schema": {
+        "required": [
+         "ok"
+        ]
+       }
+      }
+     },
+     "x-refused-success": true
+    },
+    "x-place": "/users"
+   },
+   "/users.setPresence": {
+    "post": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Either `auto` or `away`",
+       "in": "formData",
+       "name": "presence",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/users"
+   },
+   "/views.open": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Exchange a trigger to post to the user.",
+       "in": "query",
+       "name": "trigger_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "A [view payload](/reference/surfaces/views). This must be a JSON-encoded string.",
+       "in": "query",
+       "name": "view",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/views"
+   },
+   "/views.publish": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "`id` of the user you want publish a view to.",
+       "in": "query",
+       "name": "user_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "A [view payload](/reference/surfaces/views). This must be a JSON-encoded string.",
+       "in": "query",
+       "name": "view",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "A string that represents view state to protect against possible race conditions.",
+       "in": "query",
+       "name": "hash",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/views"
+   },
+   "/views.push": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Exchange a trigger to post to the user.",
+       "in": "query",
+       "name": "trigger_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "A [view payload](/reference/surfaces/views). This must be a JSON-encoded string.",
+       "in": "query",
+       "name": "view",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/views"
+   },
+   "/views.update": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "A unique identifier of the view to be updated. Either `view_id` or `external_id` is required.",
+       "in": "query",
+       "name": "view_id",
+       "type": "string"
+      },
+      {
+       "description": "A unique identifier of the view set by the developer. Must be unique for all views on a team. Max length of 255 characters. Either `view_id` or `external_id` is required.",
+       "in": "query",
+       "name": "external_id",
+       "type": "string"
+      },
+      {
+       "description": "A [view object](/reference/surfaces/views). This must be a JSON-encoded string.",
+       "in": "query",
+       "name": "view",
+       "type": "string"
+      },
+      {
+       "description": "A string that represents view state to protect against possible race conditions.",
+       "in": "query",
+       "name": "hash",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/views"
+   },
+   "/workflows.stepCompleted": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Context identifier that maps to the correct workflow step execution.",
+       "in": "query",
+       "name": "workflow_step_execute_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "Key-value object of outputs from your step. Keys of this object reflect the configured `key` properties of your [`outputs`](/reference/workflows/workflow_step#output) array from your `workflow_step` object.",
+       "in": "query",
+       "name": "outputs",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/workflows"
+   },
+   "/workflows.stepFailed": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "Context identifier that maps to the correct workflow step execution.",
+       "in": "query",
+       "name": "workflow_step_execute_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "A JSON-based object with a `message` property that should contain a human readable error message.",
+       "in": "query",
+       "name": "error",
+       "required": true,
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/workflows"
+   },
+   "/workflows.updateStep": {
+    "get": {
+     "consumes": [
+      "application/x-www-form-urlencoded"
+     ],
+     "parameters": [
+      {
+       "description": "A context identifier provided with `view_submission` payloads used to call back to `workflows.updateStep`.",
+       "in": "query",
+       "name": "workflow_step_edit_id",
+       "required": true,
+       "type": "string"
+      },
+      {
+       "description": "A JSON key-value map of inputs required from a user during configuration. This is the data your app expects to receive when the workflow step starts. **Please note**: the embedded variable format is set and replaced by the workflow system. You cannot create custom variables that will be replaced at runtime. [Read more about variables in workflow steps here](/workflows/steps#variables).",
+       "in": "query",
+       "name": "inputs",
+       "type": "string"
+      },
+      {
+       "description": "An JSON array of output objects used during step execution. This is the data your app agrees to provide when your workflow step was executed.",
+       "in": "query",
+       "name": "outputs",
+       "type": "string"
+      },
+      {
+       "description": "An optional field that can be used to override the step name that is shown in the Workflow Builder.",
+       "in": "query",
+       "name": "step_name",
+       "type": "string"
+      },
+      {
+       "description": "An optional field that can be used to override app image that is shown in the Workflow Builder.",
+       "in": "query",
+       "name": "step_image_url",
+       "type": "string"
+      }
+     ],
+     "x-refused-success": true
+    },
+    "x-place": "/workflows"
+   }
+  }
+ }
+}

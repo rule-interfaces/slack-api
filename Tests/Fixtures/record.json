@@ -1,0 +1,1478 @@
+{
+  "calls": {
+    "GET /admin.apps.approved.list": "admin.apps.approved.list",
+    "GET /admin.apps.requests.list": "admin.apps.requests.list",
+    "GET /admin.apps.restricted.list": "admin.apps.restricted.list",
+    "GET /admin.conversations.ekm.listOriginalConnectedChannelInfo": "admin.conversations.ekm.listOriginalConnectedChannelInfo",
+    "GET /admin.conversations.getConversationPrefs": "admin.conversations.getConversationPrefs",
+    "GET /admin.conversations.getTeams": "admin.conversations.getTeams",
+    "GET /admin.conversations.restrictAccess.listGroups": "admin.conversations.restrictAccess.listGroups",
+    "GET /admin.conversations.search": "admin.conversations.search",
+    "GET /admin.emoji.list": "admin.emoji.list",
+    "GET /admin.inviteRequests.approved.list": "admin.inviteRequests.approved.list",
+    "GET /admin.inviteRequests.denied.list": "admin.inviteRequests.denied.list",
+    "GET /admin.inviteRequests.list": "admin.inviteRequests.list",
+    "GET /admin.teams.admins.list": "admin.teams.admins.list",
+    "GET /admin.teams.list": "admin.teams.list",
+    "GET /admin.teams.owners.list": "admin.teams.owners.list",
+    "GET /admin.teams.settings.info": "admin.teams.settings.info",
+    "GET /admin.usergroups.listChannels": "admin.usergroups.listChannels",
+    "GET /admin.users.list": "admin.users.list",
+    "GET /api.test": "api.test",
+    "GET /apps.event.authorizations.list": "apps.event.authorizations.list",
+    "GET /apps.permissions.info": "apps.permissions.info",
+    "GET /apps.permissions.request": "apps.permissions.request",
+    "GET /apps.permissions.resources.list": "apps.permissions.resources.list",
+    "GET /apps.permissions.scopes.list": "apps.permissions.scopes.list",
+    "GET /apps.permissions.users.list": "apps.permissions.users.list",
+    "GET /apps.permissions.users.request": "apps.permissions.users.request",
+    "GET /apps.uninstall": "apps.uninstall",
+    "GET /auth.revoke": "auth.revoke",
+    "GET /auth.test": "auth.test",
+    "GET /bots.info": "bots.info",
+    "GET /calls.info": "calls.info",
+    "GET /chat.getPermalink": "chat.getPermalink",
+    "GET /chat.scheduledMessages.list": "chat.scheduledMessages.list",
+    "GET /conversations.history": "conversations.history",
+    "GET /conversations.info": "conversations.info",
+    "GET /conversations.list": "conversations.list",
+    "GET /conversations.members": "conversations.members",
+    "GET /conversations.replies": "conversations.replies",
+    "GET /dialog.open": "dialog.open",
+    "GET /dnd.info": "dnd.info",
+    "GET /dnd.teamInfo": "dnd.teamInfo",
+    "GET /emoji.list": "emoji.list",
+    "GET /files.info": "files.info",
+    "GET /files.list": "files.list",
+    "GET /files.remote.info": "files.remote.info",
+    "GET /files.remote.list": "files.remote.list",
+    "GET /files.remote.share": "files.remote.share",
+    "GET /migration.exchange": "migration.exchange",
+    "GET /oauth.access": "oauth.access",
+    "GET /oauth.token": "oauth.token",
+    "GET /oauth.v2.access": "oauth.v2.access",
+    "GET /pins.list": "pins.list",
+    "GET /reactions.get": "reactions.get",
+    "GET /reactions.list": "reactions.list",
+    "GET /reminders.info": "reminders.info",
+    "GET /reminders.list": "reminders.list",
+    "GET /rtm.connect": "rtm.connect",
+    "GET /search.messages": "search.messages",
+    "GET /stars.list": "stars.list",
+    "GET /team.accessLogs": "team.accessLogs",
+    "GET /team.billableInfo": "team.billableInfo",
+    "GET /team.info": "team.info",
+    "GET /team.integrationLogs": "team.integrationLogs",
+    "GET /team.profile.get": "team.profile.get",
+    "GET /usergroups.list": "usergroups.list",
+    "GET /usergroups.users.list": "usergroups.users.list",
+    "GET /users.conversations": "users.conversations",
+    "GET /users.getPresence": "users.getPresence",
+    "GET /users.identity": "users.identity",
+    "GET /users.info": "users.info",
+    "GET /users.list": "users.list",
+    "GET /users.lookupByEmail": "users.lookupByEmail",
+    "GET /users.profile.get": "users.profile.get",
+    "GET /views.open": "views.open",
+    "GET /views.publish": "views.publish",
+    "GET /views.push": "views.push",
+    "GET /views.update": "views.update",
+    "GET /workflows.stepCompleted": "workflows.stepCompleted",
+    "GET /workflows.stepFailed": "workflows.stepFailed",
+    "GET /workflows.updateStep": "workflows.updateStep",
+    "POST /admin.apps.approve": "admin.apps.approve",
+    "POST /admin.apps.restrict": "admin.apps.restrict",
+    "POST /admin.conversations.archive": "admin.conversations.archive",
+    "POST /admin.conversations.convertToPrivate": "admin.conversations.convertToPrivate",
+    "POST /admin.conversations.create": "admin.conversations.create",
+    "POST /admin.conversations.delete": "admin.conversations.delete",
+    "POST /admin.conversations.disconnectShared": "admin.conversations.disconnectShared",
+    "POST /admin.conversations.invite": "admin.conversations.invite",
+    "POST /admin.conversations.rename": "admin.conversations.rename",
+    "POST /admin.conversations.restrictAccess.addGroup": "admin.conversations.restrictAccess.addGroup",
+    "POST /admin.conversations.restrictAccess.removeGroup": "admin.conversations.restrictAccess.removeGroup",
+    "POST /admin.conversations.setConversationPrefs": "admin.conversations.setConversationPrefs",
+    "POST /admin.conversations.setTeams": "admin.conversations.setTeams",
+    "POST /admin.conversations.unarchive": "admin.conversations.unarchive",
+    "POST /admin.emoji.add": "admin.emoji.add",
+    "POST /admin.emoji.addAlias": "admin.emoji.addAlias",
+    "POST /admin.emoji.remove": "admin.emoji.remove",
+    "POST /admin.emoji.rename": "admin.emoji.rename",
+    "POST /admin.inviteRequests.approve": "admin.inviteRequests.approve",
+    "POST /admin.inviteRequests.deny": "admin.inviteRequests.deny",
+    "POST /admin.teams.create": "admin.teams.create",
+    "POST /admin.teams.settings.setDefaultChannels": "admin.teams.settings.setDefaultChannels",
+    "POST /admin.teams.settings.setDescription": "admin.teams.settings.setDescription",
+    "POST /admin.teams.settings.setDiscoverability": "admin.teams.settings.setDiscoverability",
+    "POST /admin.teams.settings.setIcon": "admin.teams.settings.setIcon",
+    "POST /admin.teams.settings.setName": "admin.teams.settings.setName",
+    "POST /admin.usergroups.addChannels": "admin.usergroups.addChannels",
+    "POST /admin.usergroups.addTeams": "admin.usergroups.addTeams",
+    "POST /admin.usergroups.removeChannels": "admin.usergroups.removeChannels",
+    "POST /admin.users.assign": "admin.users.assign",
+    "POST /admin.users.invite": "admin.users.invite",
+    "POST /admin.users.remove": "admin.users.remove",
+    "POST /admin.users.session.invalidate": "admin.users.session.invalidate",
+    "POST /admin.users.session.reset": "admin.users.session.reset",
+    "POST /admin.users.setAdmin": "admin.users.setAdmin",
+    "POST /admin.users.setExpiration": "admin.users.setExpiration",
+    "POST /admin.users.setOwner": "admin.users.setOwner",
+    "POST /admin.users.setRegular": "admin.users.setRegular",
+    "POST /calls.add": "calls.add",
+    "POST /calls.end": "calls.end",
+    "POST /calls.participants.add": "calls.participants.add",
+    "POST /calls.participants.remove": "calls.participants.remove",
+    "POST /calls.update": "calls.update",
+    "POST /chat.delete": "chat.delete",
+    "POST /chat.deleteScheduledMessage": "chat.deleteScheduledMessage",
+    "POST /chat.meMessage": "chat.meMessage",
+    "POST /chat.postEphemeral": "chat.postEphemeral",
+    "POST /chat.postMessage": "chat.postMessage",
+    "POST /chat.scheduleMessage": "chat.scheduleMessage",
+    "POST /chat.unfurl": "chat.unfurl",
+    "POST /chat.update": "chat.update",
+    "POST /conversations.archive": "conversations.archive",
+    "POST /conversations.close": "conversations.close",
+    "POST /conversations.create": "conversations.create",
+    "POST /conversations.invite": "conversations.invite",
+    "POST /conversations.join": "conversations.join",
+    "POST /conversations.kick": "conversations.kick",
+    "POST /conversations.leave": "conversations.leave",
+    "POST /conversations.mark": "conversations.mark",
+    "POST /conversations.open": "conversations.open",
+    "POST /conversations.rename": "conversations.rename",
+    "POST /conversations.setPurpose": "conversations.setPurpose",
+    "POST /conversations.setTopic": "conversations.setTopic",
+    "POST /conversations.unarchive": "conversations.unarchive",
+    "POST /dnd.endDnd": "dnd.endDnd",
+    "POST /dnd.endSnooze": "dnd.endSnooze",
+    "POST /dnd.setSnooze": "dnd.setSnooze",
+    "POST /files.comments.delete": "files.comments.delete",
+    "POST /files.delete": "files.delete",
+    "POST /files.remote.add": "files.remote.add",
+    "POST /files.remote.remove": "files.remote.remove",
+    "POST /files.remote.update": "files.remote.update",
+    "POST /files.revokePublicURL": "files.revokePublicURL",
+    "POST /files.sharedPublicURL": "files.sharedPublicURL",
+    "POST /files.upload": "files.upload",
+    "POST /pins.add": "pins.add",
+    "POST /pins.remove": "pins.remove",
+    "POST /reactions.add": "reactions.add",
+    "POST /reactions.remove": "reactions.remove",
+    "POST /reminders.add": "reminders.add",
+    "POST /reminders.complete": "reminders.complete",
+    "POST /reminders.delete": "reminders.delete",
+    "POST /stars.add": "stars.add",
+    "POST /stars.remove": "stars.remove",
+    "POST /usergroups.create": "usergroups.create",
+    "POST /usergroups.disable": "usergroups.disable",
+    "POST /usergroups.enable": "usergroups.enable",
+    "POST /usergroups.update": "usergroups.update",
+    "POST /usergroups.users.update": "usergroups.users.update",
+    "POST /users.deletePhoto": "users.deletePhoto",
+    "POST /users.profile.set": "users.profile.set",
+    "POST /users.setActive": "users.setActive",
+    "POST /users.setPhoto": "users.setPhoto",
+    "POST /users.setPresence": "users.setPresence"
+  },
+  "cases": {
+    "Slack.API.Admin.Apps.Approved.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Apps.Reply.Approve.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Apps.Reply.Restrict.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Apps.Requests.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Apps.Restricted.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.Ekm.Reply.ListOriginalConnectedChannelInfo.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.Reply.Archive.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.Reply.ConvertToPrivate.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.Reply.Create.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.Reply.Delete.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.Reply.DisconnectShared.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.Reply.GetConversationPrefs.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.Reply.GetTeams.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.Reply.Invite.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.Reply.Rename.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.Reply.SetConversationPrefs.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.Reply.SetTeams.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.Reply.Unarchive.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.RestrictAccess.Reply.AddGroup.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.RestrictAccess.Reply.ListGroups.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Conversations.RestrictAccess.Reply.RemoveGroup.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Emoji.Reply.Add.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Emoji.Reply.AddAlias.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Emoji.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Emoji.Reply.Remove.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Emoji.Reply.Rename.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.InviteRequests.Approved.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.InviteRequests.Denied.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.InviteRequests.Reply.Approve.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.InviteRequests.Reply.Deny.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.InviteRequests.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Teams.Admins.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Teams.Owners.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Teams.Reply.Create.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Teams.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Teams.Settings.Reply.Info.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Teams.Settings.Reply.SetDefaultChannels.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Teams.Settings.Reply.SetDescription.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Teams.Settings.Reply.SetDiscoverability.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Teams.Settings.Reply.SetIcon.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Teams.Settings.Reply.SetName.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Usergroups.Reply.AddChannels.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Usergroups.Reply.AddTeams.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Usergroups.Reply.ListChannels.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Usergroups.Reply.RemoveChannels.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Users.Reply.Assign.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Users.Reply.Invite.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Users.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Users.Reply.Remove.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Users.Reply.SetAdmin.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Users.Reply.SetExpiration.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Users.Reply.SetOwner.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Users.Reply.SetRegular.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Users.Session.Reply.Invalidate.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Admin.Users.Session.Reply.Reset.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Api.Reply.Test.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Apps.Event.Authorizations.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Apps.Permissions.Reply.Info.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Apps.Permissions.Reply.Request.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Apps.Permissions.Resources.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Apps.Permissions.Scopes.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Apps.Permissions.Users.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Apps.Permissions.Users.Reply.Request.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Apps.Reply.Uninstall.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Auth.Reply.Revoke.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Auth.Reply.Test.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Bots.Reply.Info.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Calls.Participants.Reply.Add.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Calls.Participants.Reply.Remove.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Calls.Reply.Add.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Calls.Reply.End.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Calls.Reply.Info.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Calls.Reply.Update.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Chat.Reply.Delete.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Chat.Reply.DeleteScheduledMessage.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Chat.Reply.GetPermalink.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Chat.Reply.MeMessage.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Chat.Reply.PostEphemeral.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Chat.Reply.PostMessage.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Chat.Reply.ScheduleMessage.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Chat.Reply.Unfurl.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Chat.Reply.Update.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Chat.ScheduledMessages.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.Archive.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.Close.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.Create.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.History.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.Info.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.Invite.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.Join.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.Kick.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.Leave.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.Mark.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.Members.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.Open.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.Rename.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.Replies.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.SetPurpose.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.SetTopic.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Conversations.Reply.Unarchive.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Dialog.Reply.Open.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Dnd.Reply.EndDnd.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Dnd.Reply.EndSnooze.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Dnd.Reply.Info.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Dnd.Reply.SetSnooze.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Dnd.Reply.TeamInfo.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Emoji.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Files.Comments.Reply.Delete.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Files.Remote.Reply.Add.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Files.Remote.Reply.Info.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Files.Remote.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Files.Remote.Reply.Remove.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Files.Remote.Reply.Share.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Files.Remote.Reply.Update.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Files.Reply.Delete.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Files.Reply.Info.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Files.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Files.Reply.RevokePublicURL.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Files.Reply.SharedPublicURL.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Files.Reply.Upload.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Migration.Reply.Exchange.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Oauth.Reply.Token.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Oauth.V2.Reply.Access.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Pins.Reply.Add.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Pins.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Pins.Reply.Remove.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Reactions.Reply.Add.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Reactions.Reply.Get.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Reactions.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Reactions.Reply.Remove.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Reminders.Reply.Add.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Reminders.Reply.Complete.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Reminders.Reply.Delete.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Reminders.Reply.Info.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Reminders.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Rtm.Reply.Connect.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Search.Reply.Messages.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Stars.Reply.Add.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Stars.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Stars.Reply.Remove.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Team.Profile.Reply.Get.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Team.Reply.AccessLogs.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Team.Reply.BillableInfo.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Team.Reply.Info.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Team.Reply.IntegrationLogs.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Usergroups.Reply.Create.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Usergroups.Reply.Disable.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Usergroups.Reply.Enable.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Usergroups.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Usergroups.Reply.Update.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Usergroups.Users.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Usergroups.Users.Reply.Update.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Users.Profile.Reply.Get.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Users.Profile.Reply.Set.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Users.Reply.Conversations.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Users.Reply.DeletePhoto.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Users.Reply.GetPresence.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Users.Reply.Identity.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Users.Reply.Info.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Users.Reply.List.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Users.Reply.LookupByEmail.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Users.Reply.SetActive.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Users.Reply.SetPhoto.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Users.Reply.SetPresence.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Views.Reply.Open.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Views.Reply.Publish.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Views.Reply.Push.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Views.Reply.Update.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Workflows.Reply.StepCompleted.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Workflows.Reply.StepFailed.Ok": {
+      "true": "true"
+    },
+    "Slack.API.Workflows.Reply.UpdateStep.Ok": {
+      "true": "true"
+    },
+    "Slack.ObjsTeam.Plan": {
+      "compliance": "compliance",
+      "enterprise": "enterprise",
+      "plus": "plus",
+      "std": "std"
+    },
+    "Slack.ObjsTeamProfileField.TypeValue": {
+      "date": "date",
+      "link": "link",
+      "mailto": "mailto",
+      "options_list": "optionsList",
+      "text": "text",
+      "user": "user"
+    }
+  },
+  "nested": [
+    "Slack.API.Admin.Apps.Approved.Reply.List",
+    "Slack.API.Admin.Apps.Approved.Reply.List.Ok",
+    "Slack.API.Admin.Apps.Approved.Request.ListQuery",
+    "Slack.API.Admin.Apps.Reply.Approve",
+    "Slack.API.Admin.Apps.Reply.Approve.Ok",
+    "Slack.API.Admin.Apps.Reply.Restrict",
+    "Slack.API.Admin.Apps.Reply.Restrict.Ok",
+    "Slack.API.Admin.Apps.Request.Approve",
+    "Slack.API.Admin.Apps.Request.Restrict",
+    "Slack.API.Admin.Apps.Requests.Reply.List",
+    "Slack.API.Admin.Apps.Requests.Reply.List.Ok",
+    "Slack.API.Admin.Apps.Requests.Request.ListQuery",
+    "Slack.API.Admin.Apps.Restricted.Reply.List",
+    "Slack.API.Admin.Apps.Restricted.Reply.List.Ok",
+    "Slack.API.Admin.Apps.Restricted.Request.ListQuery",
+    "Slack.API.Admin.Conversations.Ekm.Reply.ListOriginalConnectedChannelInfo",
+    "Slack.API.Admin.Conversations.Ekm.Reply.ListOriginalConnectedChannelInfo.Ok",
+    "Slack.API.Admin.Conversations.Ekm.Request.ListOriginalConnectedChannelInfoQuery",
+    "Slack.API.Admin.Conversations.Reply.Archive",
+    "Slack.API.Admin.Conversations.Reply.Archive.Ok",
+    "Slack.API.Admin.Conversations.Reply.ConvertToPrivate",
+    "Slack.API.Admin.Conversations.Reply.ConvertToPrivate.Ok",
+    "Slack.API.Admin.Conversations.Reply.Create",
+    "Slack.API.Admin.Conversations.Reply.Create.Ok",
+    "Slack.API.Admin.Conversations.Reply.Delete",
+    "Slack.API.Admin.Conversations.Reply.Delete.Ok",
+    "Slack.API.Admin.Conversations.Reply.DisconnectShared",
+    "Slack.API.Admin.Conversations.Reply.DisconnectShared.Ok",
+    "Slack.API.Admin.Conversations.Reply.GetConversationPrefs",
+    "Slack.API.Admin.Conversations.Reply.GetConversationPrefs.Ok",
+    "Slack.API.Admin.Conversations.Reply.GetConversationPrefs.Prefs",
+    "Slack.API.Admin.Conversations.Reply.GetConversationPrefs.Prefs.CanThread",
+    "Slack.API.Admin.Conversations.Reply.GetConversationPrefs.Prefs.WhoCanPost",
+    "Slack.API.Admin.Conversations.Reply.GetTeams",
+    "Slack.API.Admin.Conversations.Reply.GetTeams.Ok",
+    "Slack.API.Admin.Conversations.Reply.GetTeams.ResponseMetadata",
+    "Slack.API.Admin.Conversations.Reply.Invite",
+    "Slack.API.Admin.Conversations.Reply.Invite.Ok",
+    "Slack.API.Admin.Conversations.Reply.Rename",
+    "Slack.API.Admin.Conversations.Reply.Rename.Ok",
+    "Slack.API.Admin.Conversations.Reply.Search",
+    "Slack.API.Admin.Conversations.Reply.SetConversationPrefs",
+    "Slack.API.Admin.Conversations.Reply.SetConversationPrefs.Ok",
+    "Slack.API.Admin.Conversations.Reply.SetTeams",
+    "Slack.API.Admin.Conversations.Reply.SetTeams.Ok",
+    "Slack.API.Admin.Conversations.Reply.Unarchive",
+    "Slack.API.Admin.Conversations.Reply.Unarchive.Ok",
+    "Slack.API.Admin.Conversations.Request.Archive",
+    "Slack.API.Admin.Conversations.Request.ConvertToPrivate",
+    "Slack.API.Admin.Conversations.Request.Create",
+    "Slack.API.Admin.Conversations.Request.Delete",
+    "Slack.API.Admin.Conversations.Request.DisconnectShared",
+    "Slack.API.Admin.Conversations.Request.GetConversationPrefsQuery",
+    "Slack.API.Admin.Conversations.Request.GetTeamsQuery",
+    "Slack.API.Admin.Conversations.Request.Invite",
+    "Slack.API.Admin.Conversations.Request.Rename",
+    "Slack.API.Admin.Conversations.Request.SearchQuery",
+    "Slack.API.Admin.Conversations.Request.SetConversationPrefs",
+    "Slack.API.Admin.Conversations.Request.SetTeams",
+    "Slack.API.Admin.Conversations.Request.Unarchive",
+    "Slack.API.Admin.Conversations.RestrictAccess.Reply.AddGroup",
+    "Slack.API.Admin.Conversations.RestrictAccess.Reply.AddGroup.Ok",
+    "Slack.API.Admin.Conversations.RestrictAccess.Reply.ListGroups",
+    "Slack.API.Admin.Conversations.RestrictAccess.Reply.ListGroups.Ok",
+    "Slack.API.Admin.Conversations.RestrictAccess.Reply.RemoveGroup",
+    "Slack.API.Admin.Conversations.RestrictAccess.Reply.RemoveGroup.Ok",
+    "Slack.API.Admin.Conversations.RestrictAccess.Request.AddGroup",
+    "Slack.API.Admin.Conversations.RestrictAccess.Request.ListGroupsQuery",
+    "Slack.API.Admin.Conversations.RestrictAccess.Request.RemoveGroup",
+    "Slack.API.Admin.Emoji.Reply.Add",
+    "Slack.API.Admin.Emoji.Reply.Add.Ok",
+    "Slack.API.Admin.Emoji.Reply.AddAlias",
+    "Slack.API.Admin.Emoji.Reply.AddAlias.Ok",
+    "Slack.API.Admin.Emoji.Reply.List",
+    "Slack.API.Admin.Emoji.Reply.List.Ok",
+    "Slack.API.Admin.Emoji.Reply.Remove",
+    "Slack.API.Admin.Emoji.Reply.Remove.Ok",
+    "Slack.API.Admin.Emoji.Reply.Rename",
+    "Slack.API.Admin.Emoji.Reply.Rename.Ok",
+    "Slack.API.Admin.Emoji.Request.Add",
+    "Slack.API.Admin.Emoji.Request.AddAlias",
+    "Slack.API.Admin.Emoji.Request.ListQuery",
+    "Slack.API.Admin.Emoji.Request.Remove",
+    "Slack.API.Admin.Emoji.Request.Rename",
+    "Slack.API.Admin.InviteRequests.Approved.Reply.List",
+    "Slack.API.Admin.InviteRequests.Approved.Reply.List.Ok",
+    "Slack.API.Admin.InviteRequests.Approved.Request.ListQuery",
+    "Slack.API.Admin.InviteRequests.Denied.Reply.List",
+    "Slack.API.Admin.InviteRequests.Denied.Reply.List.Ok",
+    "Slack.API.Admin.InviteRequests.Denied.Request.ListQuery",
+    "Slack.API.Admin.InviteRequests.Reply.Approve",
+    "Slack.API.Admin.InviteRequests.Reply.Approve.Ok",
+    "Slack.API.Admin.InviteRequests.Reply.Deny",
+    "Slack.API.Admin.InviteRequests.Reply.Deny.Ok",
+    "Slack.API.Admin.InviteRequests.Reply.List",
+    "Slack.API.Admin.InviteRequests.Reply.List.Ok",
+    "Slack.API.Admin.InviteRequests.Request.Approve",
+    "Slack.API.Admin.InviteRequests.Request.Deny",
+    "Slack.API.Admin.InviteRequests.Request.ListQuery",
+    "Slack.API.Admin.Teams.Admins.Reply.List",
+    "Slack.API.Admin.Teams.Admins.Reply.List.Ok",
+    "Slack.API.Admin.Teams.Admins.Request.ListQuery",
+    "Slack.API.Admin.Teams.Owners.Reply.List",
+    "Slack.API.Admin.Teams.Owners.Reply.List.Ok",
+    "Slack.API.Admin.Teams.Owners.Request.ListQuery",
+    "Slack.API.Admin.Teams.Reply.Create",
+    "Slack.API.Admin.Teams.Reply.Create.Ok",
+    "Slack.API.Admin.Teams.Reply.List",
+    "Slack.API.Admin.Teams.Reply.List.Ok",
+    "Slack.API.Admin.Teams.Request.Create",
+    "Slack.API.Admin.Teams.Request.ListQuery",
+    "Slack.API.Admin.Teams.Settings.Reply.Info",
+    "Slack.API.Admin.Teams.Settings.Reply.Info.Ok",
+    "Slack.API.Admin.Teams.Settings.Reply.SetDefaultChannels",
+    "Slack.API.Admin.Teams.Settings.Reply.SetDefaultChannels.Ok",
+    "Slack.API.Admin.Teams.Settings.Reply.SetDescription",
+    "Slack.API.Admin.Teams.Settings.Reply.SetDescription.Ok",
+    "Slack.API.Admin.Teams.Settings.Reply.SetDiscoverability",
+    "Slack.API.Admin.Teams.Settings.Reply.SetDiscoverability.Ok",
+    "Slack.API.Admin.Teams.Settings.Reply.SetIcon",
+    "Slack.API.Admin.Teams.Settings.Reply.SetIcon.Ok",
+    "Slack.API.Admin.Teams.Settings.Reply.SetName",
+    "Slack.API.Admin.Teams.Settings.Reply.SetName.Ok",
+    "Slack.API.Admin.Teams.Settings.Request.InfoQuery",
+    "Slack.API.Admin.Teams.Settings.Request.SetDefaultChannels",
+    "Slack.API.Admin.Teams.Settings.Request.SetDescription",
+    "Slack.API.Admin.Teams.Settings.Request.SetDiscoverability",
+    "Slack.API.Admin.Teams.Settings.Request.SetIcon",
+    "Slack.API.Admin.Teams.Settings.Request.SetName",
+    "Slack.API.Admin.Usergroups.Reply.AddChannels",
+    "Slack.API.Admin.Usergroups.Reply.AddChannels.Ok",
+    "Slack.API.Admin.Usergroups.Reply.AddTeams",
+    "Slack.API.Admin.Usergroups.Reply.AddTeams.Ok",
+    "Slack.API.Admin.Usergroups.Reply.ListChannels",
+    "Slack.API.Admin.Usergroups.Reply.ListChannels.Ok",
+    "Slack.API.Admin.Usergroups.Reply.RemoveChannels",
+    "Slack.API.Admin.Usergroups.Reply.RemoveChannels.Ok",
+    "Slack.API.Admin.Usergroups.Request.AddChannels",
+    "Slack.API.Admin.Usergroups.Request.AddTeams",
+    "Slack.API.Admin.Usergroups.Request.ListChannelsQuery",
+    "Slack.API.Admin.Usergroups.Request.RemoveChannels",
+    "Slack.API.Admin.Users.Reply.Assign",
+    "Slack.API.Admin.Users.Reply.Assign.Ok",
+    "Slack.API.Admin.Users.Reply.Invite",
+    "Slack.API.Admin.Users.Reply.Invite.Ok",
+    "Slack.API.Admin.Users.Reply.List",
+    "Slack.API.Admin.Users.Reply.List.Ok",
+    "Slack.API.Admin.Users.Reply.Remove",
+    "Slack.API.Admin.Users.Reply.Remove.Ok",
+    "Slack.API.Admin.Users.Reply.SetAdmin",
+    "Slack.API.Admin.Users.Reply.SetAdmin.Ok",
+    "Slack.API.Admin.Users.Reply.SetExpiration",
+    "Slack.API.Admin.Users.Reply.SetExpiration.Ok",
+    "Slack.API.Admin.Users.Reply.SetOwner",
+    "Slack.API.Admin.Users.Reply.SetOwner.Ok",
+    "Slack.API.Admin.Users.Reply.SetRegular",
+    "Slack.API.Admin.Users.Reply.SetRegular.Ok",
+    "Slack.API.Admin.Users.Request.Assign",
+    "Slack.API.Admin.Users.Request.Invite",
+    "Slack.API.Admin.Users.Request.ListQuery",
+    "Slack.API.Admin.Users.Request.Remove",
+    "Slack.API.Admin.Users.Request.SetAdmin",
+    "Slack.API.Admin.Users.Request.SetExpiration",
+    "Slack.API.Admin.Users.Request.SetOwner",
+    "Slack.API.Admin.Users.Request.SetRegular",
+    "Slack.API.Admin.Users.Session.Reply.Invalidate",
+    "Slack.API.Admin.Users.Session.Reply.Invalidate.Ok",
+    "Slack.API.Admin.Users.Session.Reply.Reset",
+    "Slack.API.Admin.Users.Session.Reply.Reset.Ok",
+    "Slack.API.Admin.Users.Session.Request.Invalidate",
+    "Slack.API.Admin.Users.Session.Request.Reset",
+    "Slack.API.Api.Reply.Test",
+    "Slack.API.Api.Reply.Test.Ok",
+    "Slack.API.Api.Request.TestQuery",
+    "Slack.API.Apps.Event.Authorizations.Reply.List",
+    "Slack.API.Apps.Event.Authorizations.Reply.List.Ok",
+    "Slack.API.Apps.Event.Authorizations.Request.ListQuery",
+    "Slack.API.Apps.Permissions.Reply.Info",
+    "Slack.API.Apps.Permissions.Reply.Info.InfoValue",
+    "Slack.API.Apps.Permissions.Reply.Info.InfoValue.AppHome",
+    "Slack.API.Apps.Permissions.Reply.Info.InfoValue.Channel",
+    "Slack.API.Apps.Permissions.Reply.Info.InfoValue.Group",
+    "Slack.API.Apps.Permissions.Reply.Info.InfoValue.Im",
+    "Slack.API.Apps.Permissions.Reply.Info.InfoValue.Mpim",
+    "Slack.API.Apps.Permissions.Reply.Info.InfoValue.Team",
+    "Slack.API.Apps.Permissions.Reply.Info.Ok",
+    "Slack.API.Apps.Permissions.Reply.Request",
+    "Slack.API.Apps.Permissions.Reply.Request.Ok",
+    "Slack.API.Apps.Permissions.RequestValues.RequestQuery",
+    "Slack.API.Apps.Permissions.Resources.Reply.List",
+    "Slack.API.Apps.Permissions.Resources.Reply.List.Ok",
+    "Slack.API.Apps.Permissions.Resources.Reply.List.Resources",
+    "Slack.API.Apps.Permissions.Resources.Reply.List.ResponseMetadata",
+    "Slack.API.Apps.Permissions.Resources.Request.ListQuery",
+    "Slack.API.Apps.Permissions.Scopes.Reply.List",
+    "Slack.API.Apps.Permissions.Scopes.Reply.List.Ok",
+    "Slack.API.Apps.Permissions.Scopes.Reply.List.Scopes",
+    "Slack.API.Apps.Permissions.Users.Reply.List",
+    "Slack.API.Apps.Permissions.Users.Reply.List.Ok",
+    "Slack.API.Apps.Permissions.Users.Reply.Request",
+    "Slack.API.Apps.Permissions.Users.Reply.Request.Ok",
+    "Slack.API.Apps.Permissions.Users.RequestValues.ListQuery",
+    "Slack.API.Apps.Permissions.Users.RequestValues.RequestQuery",
+    "Slack.API.Apps.Reply.Uninstall",
+    "Slack.API.Apps.Reply.Uninstall.Ok",
+    "Slack.API.Apps.Request.UninstallQuery",
+    "Slack.API.Auth.Reply.Revoke",
+    "Slack.API.Auth.Reply.Revoke.Ok",
+    "Slack.API.Auth.Reply.Test",
+    "Slack.API.Auth.Reply.Test.Ok",
+    "Slack.API.Auth.Request.RevokeQuery",
+    "Slack.API.Bots.Reply.Info",
+    "Slack.API.Bots.Reply.Info.Bot",
+    "Slack.API.Bots.Reply.Info.Bot.Icons",
+    "Slack.API.Bots.Reply.Info.Ok",
+    "Slack.API.Bots.Request.InfoQuery",
+    "Slack.API.Calls.Participants.Reply.Add",
+    "Slack.API.Calls.Participants.Reply.Add.Ok",
+    "Slack.API.Calls.Participants.Reply.Remove",
+    "Slack.API.Calls.Participants.Reply.Remove.Ok",
+    "Slack.API.Calls.Participants.Request.Add",
+    "Slack.API.Calls.Participants.Request.Remove",
+    "Slack.API.Calls.Reply.Add",
+    "Slack.API.Calls.Reply.Add.Ok",
+    "Slack.API.Calls.Reply.End",
+    "Slack.API.Calls.Reply.End.Ok",
+    "Slack.API.Calls.Reply.Info",
+    "Slack.API.Calls.Reply.Info.Ok",
+    "Slack.API.Calls.Reply.Update",
+    "Slack.API.Calls.Reply.Update.Ok",
+    "Slack.API.Calls.Request.Add",
+    "Slack.API.Calls.Request.End",
+    "Slack.API.Calls.Request.InfoQuery",
+    "Slack.API.Calls.Request.Update",
+    "Slack.API.Chat.Reply.Delete",
+    "Slack.API.Chat.Reply.Delete.Ok",
+    "Slack.API.Chat.Reply.DeleteScheduledMessage",
+    "Slack.API.Chat.Reply.DeleteScheduledMessage.Ok",
+    "Slack.API.Chat.Reply.GetPermalink",
+    "Slack.API.Chat.Reply.GetPermalink.Ok",
+    "Slack.API.Chat.Reply.MeMessage",
+    "Slack.API.Chat.Reply.MeMessage.Ok",
+    "Slack.API.Chat.Reply.PostEphemeral",
+    "Slack.API.Chat.Reply.PostEphemeral.Ok",
+    "Slack.API.Chat.Reply.PostMessage",
+    "Slack.API.Chat.Reply.PostMessage.Ok",
+    "Slack.API.Chat.Reply.ScheduleMessage",
+    "Slack.API.Chat.Reply.ScheduleMessage.Message",
+    "Slack.API.Chat.Reply.ScheduleMessage.Ok",
+    "Slack.API.Chat.Reply.Unfurl",
+    "Slack.API.Chat.Reply.Unfurl.Ok",
+    "Slack.API.Chat.Reply.Update",
+    "Slack.API.Chat.Reply.Update.Message",
+    "Slack.API.Chat.Reply.Update.Ok",
+    "Slack.API.Chat.Request.Delete",
+    "Slack.API.Chat.Request.DeleteScheduledMessage",
+    "Slack.API.Chat.Request.GetPermalinkQuery",
+    "Slack.API.Chat.Request.MeMessage",
+    "Slack.API.Chat.Request.PostEphemeral",
+    "Slack.API.Chat.Request.PostMessage",
+    "Slack.API.Chat.Request.ScheduleMessage",
+    "Slack.API.Chat.Request.Unfurl",
+    "Slack.API.Chat.Request.Update",
+    "Slack.API.Chat.ScheduledMessages.Reply.List",
+    "Slack.API.Chat.ScheduledMessages.Reply.List.Ok",
+    "Slack.API.Chat.ScheduledMessages.Reply.List.ResponseMetadata",
+    "Slack.API.Chat.ScheduledMessages.Reply.List.ScheduledMessages",
+    "Slack.API.Chat.ScheduledMessages.Request.ListQuery",
+    "Slack.API.Conversations.Reply.Archive",
+    "Slack.API.Conversations.Reply.Archive.Ok",
+    "Slack.API.Conversations.Reply.Close",
+    "Slack.API.Conversations.Reply.Close.Ok",
+    "Slack.API.Conversations.Reply.Create",
+    "Slack.API.Conversations.Reply.Create.Ok",
+    "Slack.API.Conversations.Reply.History",
+    "Slack.API.Conversations.Reply.History.Ok",
+    "Slack.API.Conversations.Reply.Info",
+    "Slack.API.Conversations.Reply.Info.Ok",
+    "Slack.API.Conversations.Reply.Invite",
+    "Slack.API.Conversations.Reply.Invite.Ok",
+    "Slack.API.Conversations.Reply.Join",
+    "Slack.API.Conversations.Reply.Join.Ok",
+    "Slack.API.Conversations.Reply.Join.ResponseMetadata",
+    "Slack.API.Conversations.Reply.Kick",
+    "Slack.API.Conversations.Reply.Kick.Ok",
+    "Slack.API.Conversations.Reply.Leave",
+    "Slack.API.Conversations.Reply.Leave.Ok",
+    "Slack.API.Conversations.Reply.List",
+    "Slack.API.Conversations.Reply.List.Ok",
+    "Slack.API.Conversations.Reply.List.ResponseMetadata",
+    "Slack.API.Conversations.Reply.Mark",
+    "Slack.API.Conversations.Reply.Mark.Ok",
+    "Slack.API.Conversations.Reply.Members",
+    "Slack.API.Conversations.Reply.Members.Ok",
+    "Slack.API.Conversations.Reply.Members.ResponseMetadata",
+    "Slack.API.Conversations.Reply.Open",
+    "Slack.API.Conversations.Reply.Open.Channel",
+    "Slack.API.Conversations.Reply.Open.Ok",
+    "Slack.API.Conversations.Reply.Rename",
+    "Slack.API.Conversations.Reply.Rename.Ok",
+    "Slack.API.Conversations.Reply.Replies",
+    "Slack.API.Conversations.Reply.Replies.Messages",
+    "Slack.API.Conversations.Reply.Replies.Ok",
+    "Slack.API.Conversations.Reply.SetPurpose",
+    "Slack.API.Conversations.Reply.SetPurpose.Ok",
+    "Slack.API.Conversations.Reply.SetTopic",
+    "Slack.API.Conversations.Reply.SetTopic.Ok",
+    "Slack.API.Conversations.Reply.Unarchive",
+    "Slack.API.Conversations.Reply.Unarchive.Ok",
+    "Slack.API.Conversations.Request.Archive",
+    "Slack.API.Conversations.Request.Close",
+    "Slack.API.Conversations.Request.Create",
+    "Slack.API.Conversations.Request.HistoryQuery",
+    "Slack.API.Conversations.Request.InfoQuery",
+    "Slack.API.Conversations.Request.Invite",
+    "Slack.API.Conversations.Request.Join",
+    "Slack.API.Conversations.Request.Kick",
+    "Slack.API.Conversations.Request.Leave",
+    "Slack.API.Conversations.Request.ListQuery",
+    "Slack.API.Conversations.Request.Mark",
+    "Slack.API.Conversations.Request.MembersQuery",
+    "Slack.API.Conversations.Request.Open",
+    "Slack.API.Conversations.Request.Rename",
+    "Slack.API.Conversations.Request.RepliesQuery",
+    "Slack.API.Conversations.Request.SetPurpose",
+    "Slack.API.Conversations.Request.SetTopic",
+    "Slack.API.Conversations.Request.Unarchive",
+    "Slack.API.Dialog.Reply.Open",
+    "Slack.API.Dialog.Reply.Open.Ok",
+    "Slack.API.Dialog.Request.OpenQuery",
+    "Slack.API.Dnd.Reply.EndDnd",
+    "Slack.API.Dnd.Reply.EndDnd.Ok",
+    "Slack.API.Dnd.Reply.EndSnooze",
+    "Slack.API.Dnd.Reply.EndSnooze.Ok",
+    "Slack.API.Dnd.Reply.Info",
+    "Slack.API.Dnd.Reply.Info.Ok",
+    "Slack.API.Dnd.Reply.SetSnooze",
+    "Slack.API.Dnd.Reply.SetSnooze.Ok",
+    "Slack.API.Dnd.Reply.TeamInfo",
+    "Slack.API.Dnd.Reply.TeamInfo.Ok",
+    "Slack.API.Dnd.Request.InfoQuery",
+    "Slack.API.Dnd.Request.SetSnooze",
+    "Slack.API.Dnd.Request.TeamInfoQuery",
+    "Slack.API.Emoji.Reply.List",
+    "Slack.API.Emoji.Reply.List.Ok",
+    "Slack.API.Files.Comments.Reply.Delete",
+    "Slack.API.Files.Comments.Reply.Delete.Ok",
+    "Slack.API.Files.Comments.Request.Delete",
+    "Slack.API.Files.Remote.Reply.Add",
+    "Slack.API.Files.Remote.Reply.Add.Ok",
+    "Slack.API.Files.Remote.Reply.Info",
+    "Slack.API.Files.Remote.Reply.Info.Ok",
+    "Slack.API.Files.Remote.Reply.List",
+    "Slack.API.Files.Remote.Reply.List.Ok",
+    "Slack.API.Files.Remote.Reply.Remove",
+    "Slack.API.Files.Remote.Reply.Remove.Ok",
+    "Slack.API.Files.Remote.Reply.Share",
+    "Slack.API.Files.Remote.Reply.Share.Ok",
+    "Slack.API.Files.Remote.Reply.Update",
+    "Slack.API.Files.Remote.Reply.Update.Ok",
+    "Slack.API.Files.Remote.Request.Add",
+    "Slack.API.Files.Remote.Request.InfoQuery",
+    "Slack.API.Files.Remote.Request.ListQuery",
+    "Slack.API.Files.Remote.Request.Remove",
+    "Slack.API.Files.Remote.Request.ShareQuery",
+    "Slack.API.Files.Remote.Request.Update",
+    "Slack.API.Files.Reply.Delete",
+    "Slack.API.Files.Reply.Delete.Ok",
+    "Slack.API.Files.Reply.Info",
+    "Slack.API.Files.Reply.Info.Ok",
+    "Slack.API.Files.Reply.List",
+    "Slack.API.Files.Reply.List.Ok",
+    "Slack.API.Files.Reply.RevokePublicURL",
+    "Slack.API.Files.Reply.RevokePublicURL.Ok",
+    "Slack.API.Files.Reply.SharedPublicURL",
+    "Slack.API.Files.Reply.SharedPublicURL.Ok",
+    "Slack.API.Files.Reply.Upload",
+    "Slack.API.Files.Reply.Upload.Ok",
+    "Slack.API.Files.Request.Delete",
+    "Slack.API.Files.Request.InfoQuery",
+    "Slack.API.Files.Request.ListQuery",
+    "Slack.API.Files.Request.RevokePublicURL",
+    "Slack.API.Files.Request.SharedPublicURL",
+    "Slack.API.Files.Request.Upload",
+    "Slack.API.Migration.Reply.Exchange",
+    "Slack.API.Migration.Reply.Exchange.Ok",
+    "Slack.API.Migration.Request.ExchangeQuery",
+    "Slack.API.Oauth.Reply.Access",
+    "Slack.API.Oauth.Reply.Token",
+    "Slack.API.Oauth.Reply.Token.Ok",
+    "Slack.API.Oauth.Request.AccessQuery",
+    "Slack.API.Oauth.Request.TokenQuery",
+    "Slack.API.Oauth.V2.Reply.Access",
+    "Slack.API.Oauth.V2.Reply.Access.Ok",
+    "Slack.API.Oauth.V2.Request.AccessQuery",
+    "Slack.API.Pins.Reply.Add",
+    "Slack.API.Pins.Reply.Add.Ok",
+    "Slack.API.Pins.Reply.List",
+    "Slack.API.Pins.Reply.List.Items",
+    "Slack.API.Pins.Reply.List.Ok",
+    "Slack.API.Pins.Reply.Remove",
+    "Slack.API.Pins.Reply.Remove.Ok",
+    "Slack.API.Pins.Request.Add",
+    "Slack.API.Pins.Request.ListQuery",
+    "Slack.API.Pins.Request.Remove",
+    "Slack.API.Reactions.Reply.Add",
+    "Slack.API.Reactions.Reply.Add.Ok",
+    "Slack.API.Reactions.Reply.Get",
+    "Slack.API.Reactions.Reply.Get.Ok",
+    "Slack.API.Reactions.Reply.List",
+    "Slack.API.Reactions.Reply.List.Items",
+    "Slack.API.Reactions.Reply.List.Ok",
+    "Slack.API.Reactions.Reply.Remove",
+    "Slack.API.Reactions.Reply.Remove.Ok",
+    "Slack.API.Reactions.Request.Add",
+    "Slack.API.Reactions.Request.GetQuery",
+    "Slack.API.Reactions.Request.ListQuery",
+    "Slack.API.Reactions.Request.Remove",
+    "Slack.API.Reminders.Reply.Add",
+    "Slack.API.Reminders.Reply.Add.Ok",
+    "Slack.API.Reminders.Reply.Complete",
+    "Slack.API.Reminders.Reply.Complete.Ok",
+    "Slack.API.Reminders.Reply.Delete",
+    "Slack.API.Reminders.Reply.Delete.Ok",
+    "Slack.API.Reminders.Reply.Info",
+    "Slack.API.Reminders.Reply.Info.Ok",
+    "Slack.API.Reminders.Reply.List",
+    "Slack.API.Reminders.Reply.List.Ok",
+    "Slack.API.Reminders.Request.Add",
+    "Slack.API.Reminders.Request.Complete",
+    "Slack.API.Reminders.Request.Delete",
+    "Slack.API.Reminders.Request.InfoQuery",
+    "Slack.API.Rtm.Reply.Connect",
+    "Slack.API.Rtm.Reply.Connect.Ok",
+    "Slack.API.Rtm.Reply.Connect.SelfValue",
+    "Slack.API.Rtm.Reply.Connect.Team",
+    "Slack.API.Rtm.Request.ConnectQuery",
+    "Slack.API.Search.Reply.Messages",
+    "Slack.API.Search.Reply.Messages.Ok",
+    "Slack.API.Search.Request.MessagesQuery",
+    "Slack.API.Stars.Reply.Add",
+    "Slack.API.Stars.Reply.Add.Ok",
+    "Slack.API.Stars.Reply.List",
+    "Slack.API.Stars.Reply.List.Items",
+    "Slack.API.Stars.Reply.List.Ok",
+    "Slack.API.Stars.Reply.Remove",
+    "Slack.API.Stars.Reply.Remove.Ok",
+    "Slack.API.Stars.Request.Add",
+    "Slack.API.Stars.Request.ListQuery",
+    "Slack.API.Stars.Request.Remove",
+    "Slack.API.Team.Profile.Reply.Get",
+    "Slack.API.Team.Profile.Reply.Get.Ok",
+    "Slack.API.Team.Profile.Reply.Get.Profile",
+    "Slack.API.Team.Profile.Request.GetQuery",
+    "Slack.API.Team.Reply.AccessLogs",
+    "Slack.API.Team.Reply.AccessLogs.Logins",
+    "Slack.API.Team.Reply.AccessLogs.Ok",
+    "Slack.API.Team.Reply.BillableInfo",
+    "Slack.API.Team.Reply.BillableInfo.Ok",
+    "Slack.API.Team.Reply.Info",
+    "Slack.API.Team.Reply.Info.Ok",
+    "Slack.API.Team.Reply.IntegrationLogs",
+    "Slack.API.Team.Reply.IntegrationLogs.Logs",
+    "Slack.API.Team.Reply.IntegrationLogs.Ok",
+    "Slack.API.Team.Request.AccessLogsQuery",
+    "Slack.API.Team.Request.BillableInfoQuery",
+    "Slack.API.Team.Request.InfoQuery",
+    "Slack.API.Team.Request.IntegrationLogsQuery",
+    "Slack.API.Usergroups.Reply.Create",
+    "Slack.API.Usergroups.Reply.Create.Ok",
+    "Slack.API.Usergroups.Reply.Disable",
+    "Slack.API.Usergroups.Reply.Disable.Ok",
+    "Slack.API.Usergroups.Reply.Enable",
+    "Slack.API.Usergroups.Reply.Enable.Ok",
+    "Slack.API.Usergroups.Reply.List",
+    "Slack.API.Usergroups.Reply.List.Ok",
+    "Slack.API.Usergroups.Reply.Update",
+    "Slack.API.Usergroups.Reply.Update.Ok",
+    "Slack.API.Usergroups.Request.Create",
+    "Slack.API.Usergroups.Request.Disable",
+    "Slack.API.Usergroups.Request.Enable",
+    "Slack.API.Usergroups.Request.ListQuery",
+    "Slack.API.Usergroups.Request.Update",
+    "Slack.API.Usergroups.Users.Reply.List",
+    "Slack.API.Usergroups.Users.Reply.List.Ok",
+    "Slack.API.Usergroups.Users.Reply.Update",
+    "Slack.API.Usergroups.Users.Reply.Update.Ok",
+    "Slack.API.Usergroups.Users.Request.ListQuery",
+    "Slack.API.Usergroups.Users.Request.Update",
+    "Slack.API.Users.Profile.Reply.Get",
+    "Slack.API.Users.Profile.Reply.Get.Ok",
+    "Slack.API.Users.Profile.Reply.Set",
+    "Slack.API.Users.Profile.Reply.Set.Ok",
+    "Slack.API.Users.Profile.Request.GetQuery",
+    "Slack.API.Users.Profile.Request.Set",
+    "Slack.API.Users.Reply.Conversations",
+    "Slack.API.Users.Reply.Conversations.Ok",
+    "Slack.API.Users.Reply.Conversations.ResponseMetadata",
+    "Slack.API.Users.Reply.DeletePhoto",
+    "Slack.API.Users.Reply.DeletePhoto.Ok",
+    "Slack.API.Users.Reply.GetPresence",
+    "Slack.API.Users.Reply.GetPresence.Ok",
+    "Slack.API.Users.Reply.Identity",
+    "Slack.API.Users.Reply.Identity.Ok",
+    "Slack.API.Users.Reply.Identity.Team",
+    "Slack.API.Users.Reply.Identity.User",
+    "Slack.API.Users.Reply.Info",
+    "Slack.API.Users.Reply.Info.Ok",
+    "Slack.API.Users.Reply.List",
+    "Slack.API.Users.Reply.List.Ok",
+    "Slack.API.Users.Reply.LookupByEmail",
+    "Slack.API.Users.Reply.LookupByEmail.Ok",
+    "Slack.API.Users.Reply.SetActive",
+    "Slack.API.Users.Reply.SetActive.Ok",
+    "Slack.API.Users.Reply.SetPhoto",
+    "Slack.API.Users.Reply.SetPhoto.Ok",
+    "Slack.API.Users.Reply.SetPhoto.Profile",
+    "Slack.API.Users.Reply.SetPresence",
+    "Slack.API.Users.Reply.SetPresence.Ok",
+    "Slack.API.Users.Request.ConversationsQuery",
+    "Slack.API.Users.Request.GetPresenceQuery",
+    "Slack.API.Users.Request.InfoQuery",
+    "Slack.API.Users.Request.ListQuery",
+    "Slack.API.Users.Request.LookupByEmailQuery",
+    "Slack.API.Users.Request.SetPhoto",
+    "Slack.API.Users.Request.SetPresence",
+    "Slack.API.Views.Reply.Open",
+    "Slack.API.Views.Reply.Open.Ok",
+    "Slack.API.Views.Reply.Publish",
+    "Slack.API.Views.Reply.Publish.Ok",
+    "Slack.API.Views.Reply.Push",
+    "Slack.API.Views.Reply.Push.Ok",
+    "Slack.API.Views.Reply.Update",
+    "Slack.API.Views.Reply.Update.Ok",
+    "Slack.API.Views.Request.OpenQuery",
+    "Slack.API.Views.Request.PublishQuery",
+    "Slack.API.Views.Request.PushQuery",
+    "Slack.API.Views.Request.UpdateQuery",
+    "Slack.API.Workflows.Reply.StepCompleted",
+    "Slack.API.Workflows.Reply.StepCompleted.Ok",
+    "Slack.API.Workflows.Reply.StepFailed",
+    "Slack.API.Workflows.Reply.StepFailed.Ok",
+    "Slack.API.Workflows.Reply.UpdateStep",
+    "Slack.API.Workflows.Reply.UpdateStep.Ok",
+    "Slack.API.Workflows.Request.StepCompletedQuery",
+    "Slack.API.Workflows.Request.StepFailedQuery",
+    "Slack.API.Workflows.Request.UpdateStepQuery",
+    "Slack.ObjsBotProfile.Icons",
+    "Slack.ObjsChannel.Purpose",
+    "Slack.ObjsChannel.Topic",
+    "Slack.ObjsConversation.DisplayCounts",
+    "Slack.ObjsConversation.Purpose",
+    "Slack.ObjsConversation.Shares",
+    "Slack.ObjsConversation.Topic",
+    "Slack.ObjsExternalOrgMigrations.Current",
+    "Slack.ObjsFile.Shares",
+    "Slack.ObjsMessage.Attachments",
+    "Slack.ObjsMessage.Blocks",
+    "Slack.ObjsMessage.Icons",
+    "Slack.ObjsSubteam.Prefs",
+    "Slack.ObjsTeam.Plan",
+    "Slack.ObjsTeam.SsoProvider",
+    "Slack.ObjsTeamProfileField.TypeValue",
+    "Slack.ObjsUser.TeamProfile"
+  ],
+  "operations": {
+    "GET /admin.apps.approved.list": "admin.apps.approved.list(_:)",
+    "GET /admin.apps.requests.list": "admin.apps.requests.list(_:)",
+    "GET /admin.apps.restricted.list": "admin.apps.restricted.list(_:)",
+    "GET /admin.conversations.ekm.listOriginalConnectedChannelInfo": "admin.conversations.ekm.listOriginalConnectedChannelInfo(_:)",
+    "GET /admin.conversations.getConversationPrefs": "admin.conversations.getConversationPrefs(_:)",
+    "GET /admin.conversations.getTeams": "admin.conversations.getTeams(_:)",
+    "GET /admin.conversations.restrictAccess.listGroups": "admin.conversations.restrictAccess.listGroups(_:)",
+    "GET /admin.conversations.search": "admin.conversations.search(_:)",
+    "GET /admin.emoji.list": "admin.emoji.list(_:)",
+    "GET /admin.inviteRequests.approved.list": "admin.inviteRequests.approved.list(_:)",
+    "GET /admin.inviteRequests.denied.list": "admin.inviteRequests.denied.list(_:)",
+    "GET /admin.inviteRequests.list": "admin.inviteRequests.list(_:)",
+    "GET /admin.teams.admins.list": "admin.teams.admins.list(_:)",
+    "GET /admin.teams.list": "admin.teams.list(_:)",
+    "GET /admin.teams.owners.list": "admin.teams.owners.list(_:)",
+    "GET /admin.teams.settings.info": "admin.teams.settings.info(_:)",
+    "GET /admin.usergroups.listChannels": "admin.usergroups.listChannels(_:)",
+    "GET /admin.users.list": "admin.users.list(_:)",
+    "GET /api.test": "api.test(_:)",
+    "GET /apps.event.authorizations.list": "apps.event.authorizations.list(_:)",
+    "GET /apps.permissions.info": "apps.permissions.info()",
+    "GET /apps.permissions.request": "apps.permissions.request(_:)",
+    "GET /apps.permissions.resources.list": "apps.permissions.resources.list(_:)",
+    "GET /apps.permissions.scopes.list": "apps.permissions.scopes.list()",
+    "GET /apps.permissions.users.list": "apps.permissions.users.list(_:)",
+    "GET /apps.permissions.users.request": "apps.permissions.users.request(_:)",
+    "GET /apps.uninstall": "apps.uninstall(_:)",
+    "GET /auth.revoke": "auth.revoke(_:)",
+    "GET /auth.test": "auth.test()",
+    "GET /bots.info": "bots.info(_:)",
+    "GET /calls.info": "calls.info(_:)",
+    "GET /chat.getPermalink": "chat.getPermalink(_:)",
+    "GET /chat.scheduledMessages.list": "chat.scheduledMessages.list(_:)",
+    "GET /conversations.history": "conversations.history(_:)",
+    "GET /conversations.info": "conversations.info(_:)",
+    "GET /conversations.list": "conversations.list(_:)",
+    "GET /conversations.members": "conversations.members(_:)",
+    "GET /conversations.replies": "conversations.replies(_:)",
+    "GET /dialog.open": "dialog.open(_:)",
+    "GET /dnd.info": "dnd.info(_:)",
+    "GET /dnd.teamInfo": "dnd.teamInfo(_:)",
+    "GET /emoji.list": "emoji.list()",
+    "GET /files.info": "files.info(_:)",
+    "GET /files.list": "files.list(_:)",
+    "GET /files.remote.info": "files.remote.info(_:)",
+    "GET /files.remote.list": "files.remote.list(_:)",
+    "GET /files.remote.share": "files.remote.share(_:)",
+    "GET /migration.exchange": "migration.exchange(_:)",
+    "GET /oauth.access": "oauth.access(_:)",
+    "GET /oauth.token": "oauth.token(_:)",
+    "GET /oauth.v2.access": "oauth.v2.access(_:)",
+    "GET /pins.list": "pins.list(_:)",
+    "GET /reactions.get": "reactions.get(_:)",
+    "GET /reactions.list": "reactions.list(_:)",
+    "GET /reminders.info": "reminders.info(_:)",
+    "GET /reminders.list": "reminders.list()",
+    "GET /rtm.connect": "rtm.connect(_:)",
+    "GET /search.messages": "search.messages(_:)",
+    "GET /stars.list": "stars.list(_:)",
+    "GET /team.accessLogs": "team.accessLogs(_:)",
+    "GET /team.billableInfo": "team.billableInfo(_:)",
+    "GET /team.info": "team.info(_:)",
+    "GET /team.integrationLogs": "team.integrationLogs(_:)",
+    "GET /team.profile.get": "team.profile.get(_:)",
+    "GET /usergroups.list": "usergroups.list(_:)",
+    "GET /usergroups.users.list": "usergroups.users.list(_:)",
+    "GET /users.conversations": "users.conversations(_:)",
+    "GET /users.getPresence": "users.getPresence(_:)",
+    "GET /users.identity": "users.identity()",
+    "GET /users.info": "users.info(_:)",
+    "GET /users.list": "users.list(_:)",
+    "GET /users.lookupByEmail": "users.lookupByEmail(_:)",
+    "GET /users.profile.get": "users.profile.get(_:)",
+    "GET /views.open": "views.open(_:)",
+    "GET /views.publish": "views.publish(_:)",
+    "GET /views.push": "views.push(_:)",
+    "GET /views.update": "views.update(_:)",
+    "GET /workflows.stepCompleted": "workflows.stepCompleted(_:)",
+    "GET /workflows.stepFailed": "workflows.stepFailed(_:)",
+    "GET /workflows.updateStep": "workflows.updateStep(_:)",
+    "POST /admin.apps.approve": "admin.apps.approve(_:)",
+    "POST /admin.apps.restrict": "admin.apps.restrict(_:)",
+    "POST /admin.conversations.archive": "admin.conversations.archive(_:)",
+    "POST /admin.conversations.convertToPrivate": "admin.conversations.convertToPrivate(_:)",
+    "POST /admin.conversations.create": "admin.conversations.create(_:)",
+    "POST /admin.conversations.delete": "admin.conversations.delete(_:)",
+    "POST /admin.conversations.disconnectShared": "admin.conversations.disconnectShared(_:)",
+    "POST /admin.conversations.invite": "admin.conversations.invite(_:)",
+    "POST /admin.conversations.rename": "admin.conversations.rename(_:)",
+    "POST /admin.conversations.restrictAccess.addGroup": "admin.conversations.restrictAccess.addGroup(_:)",
+    "POST /admin.conversations.restrictAccess.removeGroup": "admin.conversations.restrictAccess.removeGroup(_:)",
+    "POST /admin.conversations.setConversationPrefs": "admin.conversations.setConversationPrefs(_:)",
+    "POST /admin.conversations.setTeams": "admin.conversations.setTeams(_:)",
+    "POST /admin.conversations.unarchive": "admin.conversations.unarchive(_:)",
+    "POST /admin.emoji.add": "admin.emoji.add(_:)",
+    "POST /admin.emoji.addAlias": "admin.emoji.addAlias(_:)",
+    "POST /admin.emoji.remove": "admin.emoji.remove(_:)",
+    "POST /admin.emoji.rename": "admin.emoji.rename(_:)",
+    "POST /admin.inviteRequests.approve": "admin.inviteRequests.approve(_:)",
+    "POST /admin.inviteRequests.deny": "admin.inviteRequests.deny(_:)",
+    "POST /admin.teams.create": "admin.teams.create(_:)",
+    "POST /admin.teams.settings.setDefaultChannels": "admin.teams.settings.setDefaultChannels(_:)",
+    "POST /admin.teams.settings.setDescription": "admin.teams.settings.setDescription(_:)",
+    "POST /admin.teams.settings.setDiscoverability": "admin.teams.settings.setDiscoverability(_:)",
+    "POST /admin.teams.settings.setIcon": "admin.teams.settings.setIcon(_:)",
+    "POST /admin.teams.settings.setName": "admin.teams.settings.setName(_:)",
+    "POST /admin.usergroups.addChannels": "admin.usergroups.addChannels(_:)",
+    "POST /admin.usergroups.addTeams": "admin.usergroups.addTeams(_:)",
+    "POST /admin.usergroups.removeChannels": "admin.usergroups.removeChannels(_:)",
+    "POST /admin.users.assign": "admin.users.assign(_:)",
+    "POST /admin.users.invite": "admin.users.invite(_:)",
+    "POST /admin.users.remove": "admin.users.remove(_:)",
+    "POST /admin.users.session.invalidate": "admin.users.session.invalidate(_:)",
+    "POST /admin.users.session.reset": "admin.users.session.reset(_:)",
+    "POST /admin.users.setAdmin": "admin.users.setAdmin(_:)",
+    "POST /admin.users.setExpiration": "admin.users.setExpiration(_:)",
+    "POST /admin.users.setOwner": "admin.users.setOwner(_:)",
+    "POST /admin.users.setRegular": "admin.users.setRegular(_:)",
+    "POST /calls.add": "calls.add(_:)",
+    "POST /calls.end": "calls.end(_:)",
+    "POST /calls.participants.add": "calls.participants.add(_:)",
+    "POST /calls.participants.remove": "calls.participants.remove(_:)",
+    "POST /calls.update": "calls.update(_:)",
+    "POST /chat.delete": "chat.delete(_:)",
+    "POST /chat.deleteScheduledMessage": "chat.deleteScheduledMessage(_:)",
+    "POST /chat.meMessage": "chat.meMessage(_:)",
+    "POST /chat.postEphemeral": "chat.postEphemeral(_:)",
+    "POST /chat.postMessage": "chat.postMessage(_:)",
+    "POST /chat.scheduleMessage": "chat.scheduleMessage(_:)",
+    "POST /chat.unfurl": "chat.unfurl(_:)",
+    "POST /chat.update": "chat.update(_:)",
+    "POST /conversations.archive": "conversations.archive(_:)",
+    "POST /conversations.close": "conversations.close(_:)",
+    "POST /conversations.create": "conversations.create(_:)",
+    "POST /conversations.invite": "conversations.invite(_:)",
+    "POST /conversations.join": "conversations.join(_:)",
+    "POST /conversations.kick": "conversations.kick(_:)",
+    "POST /conversations.leave": "conversations.leave(_:)",
+    "POST /conversations.mark": "conversations.mark(_:)",
+    "POST /conversations.open": "conversations.open(_:)",
+    "POST /conversations.rename": "conversations.rename(_:)",
+    "POST /conversations.setPurpose": "conversations.setPurpose(_:)",
+    "POST /conversations.setTopic": "conversations.setTopic(_:)",
+    "POST /conversations.unarchive": "conversations.unarchive(_:)",
+    "POST /dnd.endDnd": "dnd.endDnd()",
+    "POST /dnd.endSnooze": "dnd.endSnooze()",
+    "POST /dnd.setSnooze": "dnd.setSnooze(_:)",
+    "POST /files.comments.delete": "files.comments.delete(_:)",
+    "POST /files.delete": "files.delete(_:)",
+    "POST /files.remote.add": "files.remote.add(_:)",
+    "POST /files.remote.remove": "files.remote.remove(_:)",
+    "POST /files.remote.update": "files.remote.update(_:)",
+    "POST /files.revokePublicURL": "files.revokePublicURL(_:)",
+    "POST /files.sharedPublicURL": "files.sharedPublicURL(_:)",
+    "POST /files.upload": "files.upload(_:)",
+    "POST /pins.add": "pins.add(_:)",
+    "POST /pins.remove": "pins.remove(_:)",
+    "POST /reactions.add": "reactions.add(_:)",
+    "POST /reactions.remove": "reactions.remove(_:)",
+    "POST /reminders.add": "reminders.add(_:)",
+    "POST /reminders.complete": "reminders.complete(_:)",
+    "POST /reminders.delete": "reminders.delete(_:)",
+    "POST /stars.add": "stars.add(_:)",
+    "POST /stars.remove": "stars.remove(_:)",
+    "POST /usergroups.create": "usergroups.create(_:)",
+    "POST /usergroups.disable": "usergroups.disable(_:)",
+    "POST /usergroups.enable": "usergroups.enable(_:)",
+    "POST /usergroups.update": "usergroups.update(_:)",
+    "POST /usergroups.users.update": "usergroups.users.update(_:)",
+    "POST /users.deletePhoto": "users.deletePhoto()",
+    "POST /users.profile.set": "users.profile.set(_:)",
+    "POST /users.setActive": "users.setActive()",
+    "POST /users.setPhoto": "users.setPhoto(_:)",
+    "POST /users.setPresence": "users.setPresence(_:)"
+  },
+  "placeholders": [
+    "/paths/~1oauth.v2.access/get/responses/200/examples/application~1json/access_token"
+  ],
+  "types": {
+    "objs_bot_profile": "ObjsBotProfile",
+    "objs_channel": "ObjsChannel",
+    "objs_comment": "ObjsComment",
+    "objs_conversation": "ObjsConversation",
+    "objs_enterprise_user": "ObjsEnterpriseUser",
+    "objs_external_org_migrations": "ObjsExternalOrgMigrations",
+    "objs_file": "ObjsFile",
+    "objs_icon": "ObjsIcon",
+    "objs_message": "ObjsMessage",
+    "objs_paging": "ObjsPaging",
+    "objs_primary_owner": "ObjsPrimaryOwner",
+    "objs_reaction": "ObjsReaction",
+    "objs_reminder": "ObjsReminder",
+    "objs_resources": "ObjsResources",
+    "objs_response_metadata": "ObjsResponseMetadata",
+    "objs_subteam": "ObjsSubteam",
+    "objs_team": "ObjsTeam",
+    "objs_team_profile_field": "ObjsTeamProfileField",
+    "objs_user": "ObjsUser",
+    "objs_user_profile": "ObjsUserProfile",
+    "objs_user_profile_short": "ObjsUserProfileShort"
+  }
+}
