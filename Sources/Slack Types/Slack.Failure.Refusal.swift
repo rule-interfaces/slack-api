@@ -40,14 +40,14 @@ extension Slack.Failure.Refusal: Coding {
 
     public func serialize(_ output: Slack.Failure, into buffer: inout HTTP.Router.Response) throws(HTTP.Router.Error) {
         guard case .refused(let status, let code) = output else { throw .unprintable }
-        var text: [UInt8] = []
+        let text: [Byte]
         do throws(JSON.Error) {
-            try Slack.Failure.Explanation.coder.serialize(Slack.Failure.Explanation(ok: false, error: code), into: &text)
+            text = try Slack.Failure.Explanation.coder.serialize(Slack.Failure.Explanation(ok: false, error: code))
         } catch {
             throw .unprintable
         }
         buffer.status = status
-        buffer.content = text.map(Byte.init(bitPattern:))
+        buffer.content = text
     }
 }
 

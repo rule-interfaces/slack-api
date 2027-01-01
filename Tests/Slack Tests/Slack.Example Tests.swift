@@ -13,8 +13,7 @@ struct `Slack.Example Tests` {
 
     static func roundTrips<Value: JSON.Coded & Swift.Equatable>(_ type: Value.Type, _ text: Swift.String) throws -> Swift.Bool {
         let value = try read(type, text)
-        var bytes: [Swift.UInt8] = []
-        try Value.coder.serialize(value, into: &bytes)
+        let bytes: [Byte] = try Value.coder.serialize(value)
         return try read(type, Swift.String(decoding: bytes, as: Swift.UTF8.self)) == value
     }
 
