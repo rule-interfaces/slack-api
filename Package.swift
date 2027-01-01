@@ -42,6 +42,7 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/ietf-rfc-3986", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-6750", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-9110", branch: "main"),
+        .package(url: "https://github.com/rule-codes/standard-library-extensions", branch: "main"),
     ],
     targets: [
         .target(
@@ -179,6 +180,7 @@ let package = Package(
                 .product(name: "JSON", package: "json"),
                 .product(name: "HTTP Client", package: "http-client", condition: .when(traits: ["HTTPClient"])),
                 .product(name: "HTTP Client Interface", package: "http-client", condition: .when(traits: ["HTTPClient"])),
+                .product(name: "Standard Library Extensions Test Support", package: "standard-library-extensions"),
             ]
         ),
         .testTarget(
@@ -187,6 +189,7 @@ let package = Package(
                 .target(name: "Slack"),
                 .target(name: "Slack Test Support"),
                 .product(name: "Byte", package: "byte"),
+                .product(name: "Standard Library Extensions Test Support", package: "standard-library-extensions"),
             ]
         ),
     ],

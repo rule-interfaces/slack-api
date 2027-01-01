@@ -3,6 +3,7 @@ import HTTP
 import HTTP_Router
 import IETF_RFC_9110
 import Slack
+import Standard_Library_Extensions_Test_Support
 import Testing
 
 #if HTTPClient
@@ -23,7 +24,7 @@ struct `Slack.API Tests` {
     }
 
     @Test(
-        .timeLimit(.minutes(1)),
+        .hang,
         arguments: [
             (200, #"{"ok":false,"error":"channel_not_found"}"#, "channel_not_found"),
             (429, #"{"ok":false,"error":"ratelimited"}"#, "ratelimited"),
@@ -37,7 +38,7 @@ struct `Slack.API Tests` {
         }
     }
 
-    @Test(.timeLimit(.minutes(1)))
+    @Test(.hang)
     func `a call that gets no answer is unreachable`() async {
         let slack = Slack.Path(Slack.API(sending: { _ in throw Offline() }))
 
@@ -46,7 +47,7 @@ struct `Slack.API Tests` {
         }
     }
 
-    @Test(.timeLimit(.minutes(1)))
+    @Test(.hang)
     func `an answer that cannot be read is unreadable`() async {
         let slack = Slack.Path(Self.answering(.ok, "not JSON"))
 
@@ -74,7 +75,7 @@ struct `Slack.API Tests` {
     }
 
     #if HTTPClient
-        @Test(.timeLimit(.minutes(1)))
+        @Test(.hang)
         func `a message goes to Slack with its method, address, token and form`() async throws {
             // SAFETY: a Mutex, not an actor: it guards only short appends and reads of this record, none across an await; no atomic holds a collection.
             let asked = Mutex<[HTTP.Router.Request]>([])

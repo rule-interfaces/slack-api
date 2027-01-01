@@ -1,10 +1,11 @@
 import Byte
 import Slack
+import Standard_Library_Extensions_Test_Support
 import Testing
 
 @Suite
 struct `Slack.API.Call Tests` {
-    @Test(.timeLimit(.minutes(1)))
+    @Test(.hang)
     func `a call type is named and called through the public import`() async throws {
         let message = Slack.API.Chat.Request.PostMessage(channel: "C1H9RESGL", text: "Hello.")
         let call: Slack.API.Call = .chat(.postMessage(.init(message)))
