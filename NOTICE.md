@@ -1,0 +1,1 @@
+The description in `Tests/Fixtures/openapi.json` keeps its own licence, MIT (`Tests/Fixtures/LICENSE-MIT`, with `Tests/Fixtures/NOTICE.md`). Our AGPL and commercial licence cover only what we add. Slack is a trademark of Slack Technologies, LLC; the name says which API the package calls.
